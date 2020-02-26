@@ -14,11 +14,11 @@ Q2. Hand-written block flow diagram of the process.
 
 3. Initial data regarding the reaction kinetics necessary for simulations
 
-![](/CumeneReaction1.png)
+![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/CumeneReaction1.png)
 
 **Secondary Reaction:**
 
-![](/CumeneReaction2.png)
+![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/CumeneReaction2.png)
 
 These are the given reaction kinetics for the Cumene production reactions. We plan to simulate the reaction in a level 2 RPlug reactor, because we believe this to be the closest simulation of a packed bed reactor. As part of our investigation, we plan to test both co-current and counter-current conditions with the thermal cooling fluid being process water(U = 100 W/m^2K). The overall size of reactor will be calculated based off of an initial heat duty estimate based off of an energy balance of around our reactor. Below is an equation we can use to estimate the initial size of our reactor. 
                             Q = UA*DeltaLogmean
@@ -36,4 +36,4 @@ We will adjust as necessary as we progress through our investigation, testing di
 5. An order of magnitude estimate of the design cost.
 Here are are only considering the overall conversion to be 100%. This is reasonable assumption because there is no route in which benzene leaves the system. The secondary reaction also has a tiny reaction conversion associated with it, so when making an order of magnitude estimate, it would be safe to neglect the secondary reaction.
 
-![](/OrderofMagnitudeEstimate.png)
+![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/OrderofMagnitudeEstimate.png)
