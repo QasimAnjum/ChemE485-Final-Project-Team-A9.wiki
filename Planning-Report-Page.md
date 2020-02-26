@@ -10,7 +10,7 @@ This report provides the general framework, and investigation on a potential cum
 
 Q2. Hand-written block flow diagram of the process.
 
-![](/BFD.jpeg)
+![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/BFD.jpeg)
 
 3. Initial data regarding the reaction kinetics necessary for simulations
 
