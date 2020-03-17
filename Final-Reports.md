@@ -76,37 +76,16 @@ The plant produces approximately 220462000 pounds of cumene per year. Selling th
 Below are the raw material costs for the plant producing 220462000 lbs of cumene per year:
 
 
-**Benzene**
-
-Price [$/lb]
-
-0.3583384 
-
-Amount Needed [lb/yr]
-
-143275537.2 
-
-Yearly Cost [$/yr]
-
-51341126.5
-
-**Propylene** 
-
-Price [$/lb]
-
-0.095 
-
-Amount Needed [lb/yr]
-
-77113091.6 
-
-Yearly Cost [$/yr]
-
-7325743.7
-
-**Total Yearly Cost [$/yr]**
-
-58666870.2
+|Benzene|Propylene| 
+|-------|---------|
+|Price [$/lb]|Price [$/lb]|
+|0.3583384|0.095|
+|Amount Needed [lbs/yr]|Amount Needed [lb/yr]|
+|143275537.2|77113091.6|
+|Yearly Cost [$/yr]|Yearly Cost [$/yr]|
+|51341126.5|7325743.7|
+|**Total Yearly Cost [$/yr]**|
+|58666870.2|
 
 ### Cost of Labor
 
