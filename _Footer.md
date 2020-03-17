@@ -1,1 +1,1 @@
-![](Level1simulationconvergedpurge4percent.png)
+![](![](Level1simulationconvergedpurge4percent.png))
