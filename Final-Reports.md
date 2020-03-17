@@ -45,7 +45,7 @@ References......................................................................
 
 The design structure of the cumene production plant was modeled using Aspen Plus V8.6 simulation software via the SRK method. In this process, liquid benzene and gaseous propylene are independently fed in two streams to a mixer, then to a heat exchanger, before entering a plug flow reactor with countercurrent cooling. This reaction produces cumene and DIPB, a byproduct. Also exiting from the reactor (R-101) are the unreacted reactants and inert propane. A flash separator allows for some of the waste to leave the process before additional separations occur in two distillation towers. The first distillation tower (T-101) separates benzene through the reboiler for recovery. The benzene recovery stream is fed to a separator to recycle the benzene while purging the other remaining components. The second distillation tower (T-102) separates the desired cumene product from the DIPB.
 
-**Insert PFD Here**
+![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/ProPfd.PNG)
 
 Figure x: This is a comprehensive process flow diagram of the proposed plant created for optimizing cumene production. Included on the figure are all major pieces of equipment and process streams. Note that the following conventions are used to represent equipment: C – compressor, P – pump, E – heat exchanger, R – reactor, and T – distillation tower.
 
