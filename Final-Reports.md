@@ -126,7 +126,7 @@ Next, we used the 5 year MACRS method to calculate depreciation and use an inter
 
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/DiscreteDiscountedCFD.png)
 
-Lastly, we calculate the after tax profit and made a Discounted Cumulative CFD.
+Lastly, we calculate the after tax profit (tax rate of 40%) and made an After-Tax Discounted Cumulative CFD.
 
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/DiscountedCumulativeCFD.png)
 
