@@ -29,33 +29,33 @@ Our team was delegated with the task of designing and optimizing a cumene produc
 
 # Table of Contents
 
-Abstract
+_Abstract_
 
-Problem Statement
+_Problem Statement_
 
-Process Description
+_Process Description_
 
-Process Flow Diagram
+_Process Flow Diagram_
 
-Separations Process
+_Separations Process_
 
-Reactor Process
+_Reactor Process_
 
-Economic Analysis 
+_Economic Analysis_
 
-Fixed Capital Investment (cost of land, equipment)
+_Fixed Capital Investment (cost of land, equipment)_
 
-Capital Costs (raw materials, chemicals, labor, utilities, etc.)
+_Capital Costs (raw materials, chemicals, labor, utilities, etc.)_
 
-Order of Magnitude Estimate
+_Order of Magnitude Estimate_
 
-Discounted Cash Flow
+_Discounted Cash Flow_
 
-Health, Environmental, and Safety
+_Health, Environmental, and Safety_
 
-Conclusions and Recommendations
+_Conclusions and Recommendations_
  
-References
+_References_
 
 ***
 
