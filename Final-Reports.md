@@ -55,8 +55,8 @@ The stream names listed in the tables below correspond directly to the process f
 
 Table #:
 
-
 **Insert table here**
 
+### Reactor Process
 
-
+The design of the packed bed plug flow reactor was made by taking into consideration important factors such as reaction kinetics, temperature, pressure drop, and coolant fluid. Water was chosen for the coolant fluid due to its ease of availability, efficiency in cooling, and low cost. The reactor is **6 m** in height with a diameter of **7.62 cm**. Insert sentence about the materials of construction. The primary goal of this plant is to produce at least **100,000** metric tons of cumene per year, which means that at minimum of **97.5 kmol/hr** of cumene must be produced in the reactor. Using Aspen to simulate this process, the proposed plant was found to greatly surpass this goal with a reactor output flow rate of cumene at **146.6 kmol/hr.**
