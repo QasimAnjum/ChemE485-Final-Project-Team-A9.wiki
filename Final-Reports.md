@@ -124,7 +124,7 @@ The figure below shows the Non-Discounted Discrete CFD. The Fixed Capital Invest
 
 Next, we used the 5 year MACRS method to calculate depreciation and use an interest rate of 15% to generate a Discounted Discrete CFD. The results are relayed in the figure below.
 
-![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/DiscountedDiscreteCFD.png) 
+![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/DiscreteDiscountedCFD.png)
 
 Lastly, we calculate the after tax profit and made a Discounted Cumulative CFD.
 
