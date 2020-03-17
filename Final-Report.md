@@ -1,24 +1,30 @@
+***
 # Letter of Transmittal
 
-To whom it may concern,
+__To whom it may concern,__
 
-The enclosed report encompasses our design team's estimation of the minimum price such that the construction and operation of a new plant, which will produce 100,000 metric tons/yr of cumene, will be profitable. Our team designed and optimized a cumene production plant to minimize the break-even price of cumene that can sustain the set up and operation costs of the plant and then compared it with the current selling price. Our estimated break-even price was approximately $1.07/kg whereas the current selling price is around $1.125/kg. Therefore, we are pleased to inform you that setting up and operating a cumene production plant is feasible and can generate decent profits. 
+__The enclosed report encompasses our design team's estimation of the minimum price such that the construction and operation of a new plant, which will produce 100,000 metric tons/yr of cumene, will be profitable. Our team designed and optimized a cumene production plant to minimize the break-even price of cumene that can sustain the set up and operation costs of the plant and then compared it with the current selling price. Our estimated break-even price was approximately 1.07/kg whereas the current selling price is around 1.125/kg. Therefore, we are pleased to inform you that setting up and operating a cumene production plant is feasible and can generate decent profits.__
 
-Thank you for trusting and assigning this task to our team. I hope this report can help you make informed decisions.
+__Thank you for trusting and assigning this task to our team. I hope this report can help you make informed decisions.__
 
-Sincerely,
-Team A9
+__Sincerely,__
+
+__Team A9__
+
+***
 
 # Title Page
-                                           Production of Cumene
+                                             Production of Cumene
 
-                                          ChemE 485, Section AA 
+                                             ChemE 485, Section AA 
 
-                                       Process Design Final Report 
+                                           Process Design Final Report
 
-                           Qasim Anjum, Brigitta Bedwell, Gabe Lozada, Dorathy Ly
+                               Qasim Anjum, Brigitta Bedwell, Gabe Lozada, Dorathy Ly
+***
 # Abstract
 
+***
 # Table of Contents
 
 Abstract........................................................................................... 2
@@ -48,6 +54,8 @@ Health, Environmental, and Safety...............................................
 Conclusions and Recommendations.................................................................... 4
  
 References......................................................................................... 5
+
+***
 
 # Introduction
 ## Results
@@ -121,15 +129,26 @@ Lastly, we calculate the after tax profit (tax rate of 40%) and made an After-Ta
 
 As it can be seen, the plant becomes profitable during the third year and eventually makes around $16.5 million after-tax profit.
 
+***
 
 # Discussion
 
+***
+
 # Conclusions
+
+***
 
 # Recommendations
 
+***
+
 # References
 
+***
+
 # Appendix
+
+***
 
 # Equations
