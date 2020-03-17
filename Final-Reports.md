@@ -60,3 +60,70 @@ Table #:
 ### Reactor Process
 
 The design of the packed bed plug flow reactor was made by taking into consideration important factors such as reaction kinetics, temperature, pressure drop, and coolant fluid. Water was chosen for the coolant fluid due to its ease of availability, efficiency in cooling, and low cost. The reactor is **6 m** in height with a diameter of **7.62 cm**. Insert sentence about the materials of construction. The primary goal of this plant is to produce at least **100,000** metric tons of cumene per year, which means that at minimum of **97.5 kmol/hr** of cumene must be produced in the reactor. Using Aspen to simulate this process, the proposed plant was found to greatly surpass this goal with a reactor output flow rate of cumene at **146.6 kmol/hr.**
+
+### Separation Process
+
+The overall separations process occurs in two separators, one being a flash, and two distillation columns.
+
+## Economic Analysis
+
+### Manufacturing Cost Summary
+
+MANUFACTURING COST SUMMARY
+
+The plant produces approximately 220462000 pounds of cumene per year. Selling the product at a rate of $0.51 per pound results in a total revenue of $112500000 per year. The yearly cost of raw materials, found in Table x, is $58666870. After subtracting the cost of raw materials from the revenue, the plant still makes $53.8 million per year. This large profit will cover set-up/installation, land costs, fixed capital investment, utilities, and operating costs associated with running the plant, while still resulting in a sizable annual profit for the company.
+
+Below are the raw material costs for the plant producing 220462000 lbs of cumene per year:
+
+
+**Benzene**
+
+Price [$/lb]
+
+0.3583384 
+
+Amount Needed [lb/yr]
+
+143275537.2 
+
+Yearly Cost [$/yr]
+
+51341126.5
+
+**Propylene** 
+
+Price [$/lb]
+
+0.095 
+
+Amount Needed [lb/yr]
+
+77113091.6 
+
+Yearly Cost [$/yr]
+
+7325743.7
+
+**Total Yearly Cost [$/yr]**
+
+58666870.2
+
+### Cost of Labor
+
+The cost of operating labor per year was determined based on data obtained and presented in Turton’s Analysis, Synthesis, and Design of Chemical Processes [1]. According to this text, the number of operators per shift, NOL can be calculated using the following equation: 𝑁𝑂𝐿=(6.29+31.7𝑃2+0.23𝑁𝑁𝑃)0.5
+
+where P is the number of particulate processing steps and NNP is the number of non-particulate processing steps. For this analysis, P was assumed equal to zero and the NNP was determined from Table x.
+
+### Investment and Equipment Summary
+
+# Discussion
+
+# Conclusions
+
+# Recommendations
+
+# References
+
+# Appendix
+
+# Equations
