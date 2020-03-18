@@ -53,6 +53,18 @@ Our team was delegated with the task of designing and optimizing a cumene produc
 
 # Introduction
 
+* Our team was tasked with designing and optimizing a cumene production plant to estimate the minimum break-even price of cumene, C<sub>B</sub>, which could sustain the set up and operation costs of the plant. We were also tasked with comparing C<sub>B</sub> to the current selling price of cumene to analyze whether the process was feasible or not. 
+
+*  In order to do so, we designed and optimized our cumene production plant around minimizing C<sub>B</sub>. We used the equation below as our objective function to find the minimum C<sub>B</sub>.
+
+(Cumene Produced per Year) (CB) = Annuity Value of Total Installed Cost + Annual Cost of Raw Materials + Annual Utility Cost - Annual Revenue from Byproducts - Annual Credit from Fuel Gas and Steam
+
+* We achieved this by using operating conditions that resulted in high yields and low equipment costs. We also lowered the utility costs of the plant by using a design which relied on hot and cold process streams for heat exchange instead of thermal fluids. Furthermore, we designed the plant to recycle majority of the unreacted raw materials back into the reactor which lowered the raw material costs. All these steps optimized the objective function used and gave us C<sub>B</sub>.
+
+* There were constraints put in place for the reactor. The problem statement specified that the reaction temperature was supposed to be between 300-400 deg.C and that it should not deviate more than 20 deg.C from the optimum temperature. This constrain forced us to use a long reactor with smaller tubes which to optimize the equipment and utility costs.
+
+* Lastly, we generated Cash Flow Diagrams to visualize how much profit we would generate over 10 years if we priced the cumene between C<sub>B</sub> and the current selling price. 
+
 # Results
 ## Process Flow Diagram
 
