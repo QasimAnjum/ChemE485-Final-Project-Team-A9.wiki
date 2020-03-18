@@ -3,7 +3,7 @@
 
 __To whom it may concern,__
 
-__The enclosed report encompasses our design team's estimation of the minimum price such that the construction and operation of a new plant, which will produce 100,000 metric tons/yr of cumene, will be profitable. Our team designed and optimized a cumene production plant to minimize the break-even price of cumene C<sub>B</sub> that can sustain the set up and operation costs of the plant and then compared it with the current selling price. Our estimated C<sub>B</sub> was approximately 1.07/kg whereas the current selling price is around 1.125/kg [1]. Therefore, we are pleased to inform you that setting up and operating a cumene production plant is feasible and can generate decent profits.__
+__The enclosed report encompasses our design team's estimation of the minimum price such that the construction and operation of a new plant, which will produce 100,000 metric tons/yr of cumene, will be profitable. Our team designed and optimized a cumene production plant to minimize the break-even price of cumene C<sub>B</sub> that can sustain the set up and operation costs of the plant and then compared it with the current selling price. Our estimated C<sub>B</sub> was approximately $1.07/kg whereas the current selling price is around $1.125/kg [1]. Therefore, we are pleased to inform you that setting up and operating a cumene production plant is feasible and can generate decent profits.__
 
 __Thank you for trusting and assigning this task to our team. I hope this report can help you make informed decisions.__
 
@@ -58,11 +58,9 @@ Isopropylbenzene, more commonly referred to as cumene, is an important chemical 
 
 According to Grand View Research, the global cumene market in 2016 was worth $18.8 billion [3] and is expected to grow through the year 2025 and beyond. Our team was tasked with designing and optimizing a cumene production plant to estimate the minimum break-even price of cumene, C<sub>B</sub>, which could sustain the set up and operation costs of the plant. We were also tasked with comparing C<sub>B</sub> to the current selling price of cumene to analyze whether the process was feasible or not.  In order to do so, we designed and optimized our cumene production plant around minimizing C<sub>B</sub>. We used the equation below as our objective function to find the minimum C<sub>B</sub>: <br>
 
-(Cumene Produced per Year) (C<sub>B</sub>) = Annuity Value of Total Installed Cost + Annual Cost of Raw Materials + Annual Utility Cost - Annual Revenue from Byproducts - Annual Credit from Fuel Gas and Steam <br>
+___(Cumene Produced per Year) (C<sub>B</sub>) = Annuity Value of Total Installed Cost + Annual Cost of Raw Materials + Annual Utility Cost - Annual Revenue from Byproducts - Annual Credit from Fuel Gas and Steam___<br>
 
-We achieved this by using operating conditions that resulted in high yields and low equipment costs. We also lowered the utility costs of the plant by using a design which relied on hot and cold process streams for heat exchange instead of thermal fluids. Furthermore, we designed the plant to recycle majority of the unreacted raw materials back into the reactor which lowered the raw material costs. All these steps optimized the objective function used and gave us C<sub>B</sub>.
-
-There were constraints put in place for the reactor. The problem statement specified that the reaction temperature was supposed to be between 300-400 ℃ and that it should not deviate more than 20 ℃ from the optimum temperature. This constrain forced us to use a long reactor with smaller tubes to optimize the equipment and utility costs. Lastly, we generated Cash Flow Diagrams to visualize how much profit we would generate over 10 years if we priced the cumene between C<sub>B</sub> and the current selling price. 
+We achieved this by using operating conditions that resulted in high conversion and low equipment costs. We also lowered the utility costs of the plant by using a design which used hot and cold process streams for heat exchange instead of thermal fluids. Furthermore, we designed the plant to recycle majority of the unreacted raw materials back into the reactor which lowered the raw material costs. All these steps optimized the given objective function and gave us C<sub>B</sub>. While designing the plant we had to mindful of certain constraints. The problem statement specified that the reaction temperature was between 300-400 ℃ and that it should not deviate more than 20 ℃ from the optimum temperature. This constrain forced us to use a long reactor with smaller tubes to optimize the equipment and utility costs. At the end, we generated Cash Flow Diagrams to visualize how much profit would be  generated over 10 years if we priced the cumene between C<sub>B</sub> and the current selling price to analyze the viability of the project. 
 
 # Results
 ## Process Flow Diagram
@@ -70,7 +68,11 @@ There were constraints put in place for the reactor. The problem statement speci
 The design structure of the cumene production plant was modeled using Aspen Plus V8.6 simulation software via the SRK method. In this process, liquid benzene and gaseous propylene are independently fed in two streams. The benzene feed and the benzene recycle feed get mixed in a mixer (Mixer1). The feed and recycle streams are pressurized to 41 bar in a pump (P-101) and a compressor (C-101) and then fed to a mixer (Mixer2). After the mixer, heat exchanger (E-101) uses the products from the reactor (~380℃) to heat up the reactor feed to 360℃ then heat exchanger (E-102) heats up the process stream to 380℃. The process stream then enters a packed bed reactor (R-101) with cocurrent cooling. The reactions produce cumene by the main reaction and DIPB by a side reaction. Also exiting from the reactor (R-101) are the unreacted reactants and inert propane. The process stream, after partially heating up the feed, enters the valve (Valve) where the pressure gets lowered to 1.75 bar, then a flash separator (Flashsep) allows the easily evaporated components (mainly propane) to leave the process before additional separations occur in two distillation towers. The first distillation tower (T-101) separates mainly benzene for recovery. The second distillation tower (T-102) separates the desired product (cumene) and the byproduct (DIPB).
 
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/PFDfinal.png)
-Figure x: A comprehensive process flow diagram of the proposed plant created for optimizing cumene production. Included on the figure are all major pieces of equipment and process streams. Note that the following conventions are used to represent equipment: 
+**Figure 1.** A comprehensive process flow diagram of the proposed plant created for optimizing cumene production. Included on the figure are all major pieces of equipment and process streams. 
+
+Table 1. below relays the conventions used to represent the equipment:
+
+**Table 1.** Equipment Convention
 |Equipment Convention|
 |--------------------|
 |C – compressor|
@@ -83,7 +85,7 @@ Figure x: A comprehensive process flow diagram of the proposed plant created for
 
 The compositions of the streams in Figure x are listed in Table x. The stream names listed in Table x correspond directly to the process flow diagram in Figure x. According to the Aspen simulation, cumene is produced at a rate of 11,840 kg/h  with a purity of 99.65 wt%.  
 
-Table #. Shows the molar flow of each component, the total molar flow rate, the total mass flow rate, temperature, pressure, vapor fraction and liquid fraction of all streams.
+**Table 2.** Shows the molar flow of each component, the total molar flow rate, the total mass flow rate, temperature, pressure, vapor fraction and liquid fraction of all streams.
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/Streamtable.png)
 
 
@@ -97,8 +99,9 @@ The cost of operating labor per year was determined based on data obtained and p
 
  𝑁<sub>OL</sub>=(6.29+31.7𝑃2+0.23𝑁<sub>𝑁𝑃</sub>)0.5
 
-where P is the number of particulate processing steps and N<sub>NP</sub> is the number of non-particulate processing steps. For this analysis, P was assumed equal to zero and the N<sub>NP</sub> was determined from Table x.
-Table x: The number of particulate processing steps are shown below. Note that pumps are not included in the total N<sub>NP</sub> calculation. 
+where P is the number of particulate processing steps and N<sub>NP</sub> is the number of non-particulate processing steps. For this analysis, P was assumed equal to zero and the N<sub>NP</sub> was determined from Table 3. Note that pumps are not included in the total N<sub>NP</sub> calculation. 
+
+**Table 3.** Number of Equipment & Particulate Processing Steps.
 
 |Equipment Type|Number of Equipment|N<sub>NP</sub>|
 |--------------|-------------------|--------------|
@@ -116,17 +119,20 @@ Based on a P equal to zero and N<sub>NP</sub> equal to 11, the N<sub>OL</sub> is
 
 ### Cash Flow Diagrams
 
-We set the price of cumene to $1.1/kg which is higher than the minimum break-even price but lower than the current selling price of $1.125, and generated Cash Flow Diagrams to visualize how much profit can be generated over the span of 10 years. The figure below shows the Non-Discounted Discrete CFD. The Fixed Capital Investment was around $10.8 million, whereas, the the gross profit was around $5.2 million per year for 10 years.
+We set the price of cumene to $1.1/kg which is higher than the minimum break-even price but lower than the current selling price of $1.125, and generated Cash Flow Diagrams to visualize how much profit can be generated over the span of 10 years. The figure below displays the Non-Discounted Discrete CFD. The Fixed Capital Investment was around $10.8 million, whereas, the the gross profit was around $5.2 million per year for 10 years.
 
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/NonDiscountedDiscreteCFD.png)
+**Figure 2.** A Non-Discounted Discrete Cash Flow Diagram
 
 Next, we used the 5 year MACRS method to calculate depreciation and used an interest rate of 15% to generate a Discounted Discrete CFD. The results are relayed in the figure below.
 
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/DiscountedDiscreteCFD.png)
+**Figure 3.** A Discounted Discrete Cash Flow Diagram
 
 Lastly, we calculated the after tax profit (tax rate of 23%) and made an After-Tax Discounted Cumulative CFD.
 
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/DiscountedCumulativeCFD.png)
+**Figure 4.** A Discounted Cumulative Cash Flow Diagram
 
 As it can be seen, the plant becomes profitable during the fourth year and eventually makes around $11.9 million after-tax profit over the span of 10 years.
 
@@ -138,13 +144,17 @@ As it can be seen, the plant becomes profitable during the fourth year and event
 
 ## Reactor Process
 
-The design of the packed bed plug flow reactor was made by taking into consideration important factors such as reaction kinetics, temperature, pressure drop, and coolant fluid. Water was chosen for the coolant fluid due to its ease of availability, efficiency in cooling, and low cost. Concurrent cooling was found to be more effective because the coolest temperature of the cooling water is at the inlet side of the reactor. The reactor needs the most cooling at the inlet side of the reactor because the reaction rate is the highest at the inlet due to high reactant concentration. Therefore, concurrent cooling was found to be the best fit. Countercurrent cooling was also tested and found unfit for the process. Figure x shows the temperature of the thermal fluid (cooling water) and process stream as a function of reactor length using concurrent cooling.
+The design of the packed bed plug flow reactor was made by taking into consideration important factors such as reaction kinetics, temperature, pressure drop, and coolant fluid. Water was chosen for the coolant fluid due to its ease of availability, efficiency in cooling, and low cost. Concurrent cooling was found to be more effective because the coolest temperature of the cooling water is at the inlet side of the reactor. The reactor needs the most cooling at the inlet side of the reactor because the reaction rate is the highest at the inlet due to high reactant concentration. Therefore, concurrent cooling was found to be the best fit. Countercurrent cooling was also tested and found unfit for the process. Figure 5. shows the temperature of the thermal fluid (cooling water) and process stream as a function of reactor length using concurrent cooling.
 
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/ReactTemp.PNG)
-Figure X. Thermal fluid and process stream temperature as a function of reactor length.
+**Figure 5.** Thermal fluid and process stream temperature as a function of reactor length.
 
-The reactor configuration such as number of tubes, diameter and length was optimized in Aspen by trial and error. The main deciding factors were to keep the reactor at a constant temperature, obtain the most conversion and keep the reactor volume as low as possible. The most restricting factor was the temperature. Since the reaction is exothermic, it gives off heat, especially closer to the inlet where the reaction is the fastest. Therefore, a reactor with higher tube diameter can not get sufficient cooling near the inlet and its temperature decreases significantly towards the outlet. After trying a wide variety of options, the following was found to be the best fit: <br>
-The reactor has a volume of   **1700 cubic meters**. It has 400 tubes, each with 0.03 meter diameter and the reactor length is 15 meter. 
+The reactor configuration such as number of tubes, diameter and length was optimized in Aspen by trial and error. The main deciding factors were to keep the reactor at a constant temperature, obtain the most conversion and keep the reactor volume as low as possible. The most restricting factor was the temperature. Since the reaction is exothermic, it gives off heat, especially closer to the inlet where the reaction is the fastest. Therefore, a reactor with higher tube diameter can not get sufficient cooling near the inlet and its temperature decreases significantly towards the outlet. After trying a wide variety of options, we found the following specifications to be the best fit: <br>
+
+**Table 4.** Optimum Reactor Specifications
+|Volume (m<sup>3</sup>)|Length of Reactor (m)|Number of Tubes|Diameter of Tube (m)|
+|------|---------------|----------------|------|
+|1700|15|400|0.03|
 
 ## Separation Process
 
