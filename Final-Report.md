@@ -93,7 +93,7 @@ MANUFACTURING COST SUMMARY
 
 The plant produces approximately 220462000 pounds of cumene per year. Selling the product at a rate of $0.51 per pound results in a total revenue of $112500000 per year. The yearly cost of raw materials, found in Table x, is $58666870. After subtracting the cost of raw materials from the revenue, the plant still makes $53.8 million per year. This large profit will cover set-up/installation, land costs, fixed capital investment, utilities, and operating costs associated with running the plant, while still resulting in a sizable annual profit for the company.
 
-Below are the raw material costs for the plant producing 220462000 lbs of cumene per year:
+Table x. Below are the raw material costs for the plant producing 220462000 lbs of cumene per year:
 
 
 |Benzene|Propylene| 
