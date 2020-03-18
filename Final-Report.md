@@ -212,6 +212,10 @@ Cumene, the primary product of interest in the plant, is also extremely toxic to
 | Less | Less thermal fluid | build-up on wall of the thermal fluid pipe | Insufficient reactor inlet temperature | Flowmeter with alarm on thermal fluid flow |
 | More of | Higher temperature of stream Heat2 | Reactor temperature increases | Fire in reactor | Emergency self-shut off 
 | More of | Higher flow rate in Heat2 | Feed valve broken | Wasting reactants | Control valve sensor alarm |
+|As well as | Thermal fluid present in Reactin | Leakage of thermal fluid | Possibly dangerous reactions, contaminated products | Proper maintenance |
+| As well as | Solid particles present in process stream | Impure feed | Blocking of reactor tubes | Raw material quality inspection |
+| Part of | Reactants heated up to 375℃ | Amount or temperature of thermal fluid is insufficient | Less reaction | Thermal fluid flow and temperature alarm |
+| Reverse | Reactants leave at lower temperature | Cooling valve is on | Less reaction | Thermal fluid temperature alarm |
 
 
 
