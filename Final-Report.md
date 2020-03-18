@@ -243,6 +243,37 @@ Cumene, the primary product of interest in the plant, is also extremely toxic to
 | Part of | Cooler than designed cooling water | Wrong operator input | Less reaction | Create information sheet for operators |
 | Reverse | Process stream flows from the reactor to Reactin | Partial blockage in reactor | Pressure build up | Proper maintenance |
 
+| Process unit: | Flashsep |
+|--------------|--------------|
+| Intention: | Separates vapor phase components (at 1.75 bar) from liquid phase components|
+
+| Guide Word | Deviation | Cause | Consequence | Action|
+|--------------|--------------|--------------|--------------|--------------|
+| No | All components exit through Dist1fed |Propylene feed valve is closed | only liquid phase components in Flash separator | Composition alarm Hxin |
+| No | All components exit through Waste stream | Reactor overheated | Dangerous operating conditions, no separation | Reactor temperature alarm and self-shut off |
+| Less | Low pressure in flash separator | Valve control inaccurate | More of valuable product leaves through Waste stream |Pressure alarm in Valveout stream |
+| Less | Lower flow rate in Waste stream | Partially blocked vapor stream | Less separation, dangerous (unexpected) pressure | pressure sensor and alarm on flash separator |
+| More | More of the less volatile components leave in vapor stream | High feed flow rate | Less conversion, more waste | Feed valve control system |
+|More | Higher liquid level in flash separator | Dist1fed  is partially blocked | Liquid leaving through Waste stream | Level control system |
+| As well as | Water present in Dist1fed | Cooling water leaking into reactor | Possible corrosion, less pure products | Proper maintenance  |
+|Part of | Low liquid level | Blockage in Valveout stream |  Less liquid exiting through Dist1fed | Liquid level control |
+| Reverse | Only vapor in Flash separator| Valve is barely open | Liquid components are evaporated and exit through Waste | Pressure sensor and alarm on Valveout |
+
+
+| Process unit: | T-101 |
+|--------------|--------------|
+| Intention: | Separates benzene for recycle|
+
+| Guide Word | Deviation | Cause | Consequence | Action|
+|--------------|--------------|--------------|--------------|--------------|
+| No | Nothing enters the column | Reactor over heated | No separation takes place | Temperature control on reactor |
+| No | The column temperature is very low | Heaters broke | All components leave through Dist2fed | Temperature alarm and control system |
+| Less | Pressure decreases in T-101 | Distillation column leaking | Less separation, release of chemicals to the environment | Frequent inspection and maintenance |
+| More | Pressure increases in T-101 | Recycben stream is blocked | Product impurity increases | Proper maintenance |
+| As well as | Solid particle exiting in Dist2fed | A piece of pump broke off | Partial blockage of Dist2fed | Flowmeters to detect accumulation |
+| Part of | Compositions of Recycben and Dist2fed are less pure | Trays are weeping | Lower product purity | Pressure control system in T-101 |
+
+
 
 ***
 
