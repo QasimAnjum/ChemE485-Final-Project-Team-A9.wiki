@@ -121,7 +121,9 @@ Table x. Below are the raw material costs for the plant producing 220 million lb
 
 ### Cost of Labor
 
-The cost of operating labor per year was determined based on data obtained and presented in Turton’s Analysis, Synthesis, and Design of Chemical Processes [3]. According to this text, the number of operators per shift, N<sub>OL</sub> can be calculated using the following equation: 𝑁<sub>OL</sub>=(6.29+31.7𝑃2+0.23𝑁𝑁𝑃)0.5
+The cost of operating labor per year was determined based on data obtained and presented in Turton’s Analysis, Synthesis, and Design of Chemical Processes [3]. According to this text, the number of operators per shift, N<sub>OL</sub> can be calculated using the following equation: <br>
+
+ 𝑁<sub>OL</sub>=(6.29+31.7𝑃2+0.23𝑁𝑁𝑃)0.5
 
 where P is the number of particulate processing steps and N<sub>NP</sub> is the number of non-particulate processing steps. For this analysis, P was assumed equal to zero and the N<sub>NP</sub> was determined from Table x.
 Table x: The number of particulate processing steps are shown below. Note that pumps are not included in the total N<sub>NP</sub> calculation. 
@@ -138,7 +140,7 @@ Table x: The number of particulate processing steps are shown below. Note that p
 
 Based on a P equal to zero and N<sub>NP</sub> equal to 11, the N<sub>OL</sub> is equivalent to 2.97 operators required per shift. Assuming that a typical operator works an 8-hour shift per day, 5 days per week, for 49 weeks out of the year, the number of operators needed per year is multiplied by 4.5. Rounding up, this requires the plant to employ 14 operators per year. Turton cites from the Bureau of Labor Statistics that the typical operator makes on average $59,580/yr [3]. The total cost of operating labor annually amounts to $834,120. 
 
-### Investment and Equipment Summary
+### Equipment Summary
 
 ### Cash Flow Diagrams
 
