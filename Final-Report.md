@@ -71,7 +71,7 @@ Figure x: This is a comprehensive process flow diagram of the proposed plant cre
 
 ### Stream Tables
 
-The stream names listed in the tables below correspond directly to the process flow diagram. For each stream, the following information is provided: temperature, pressure, total and component molar flow rates, and vapor/liquid mole fractions.
+The stream names listed in Table corresponds directly to the process flow diagram in Figure 1. The stream table was made using Aspen. Cumene is produced at a rate of 98.54 kmol/h by the plant. 
 
 Table #:
 
