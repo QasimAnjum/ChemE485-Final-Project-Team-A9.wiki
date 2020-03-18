@@ -154,7 +154,7 @@ As it can be seen, the plant becomes profitable during the fourth year and event
 
 The design of the packed bed plug flow reactor was made by taking into consideration important factors such as reaction kinetics, temperature, pressure drop, and coolant fluid. Water was chosen for the coolant fluid due to its ease of availability, efficiency in cooling, and low cost. Concurrent cooling was found to be more effective because the coolest temperature of the cooling water is at the inlet side of the reactor. The reactor needs the most cooling at the inlet side of the reactor because the reaction rate is the highest at the inlet due to high reactant concentration. Therefore, concurrent cooling was found to be the best fit. Countercurrent cooling was also tested and found unfit for the process. Figure x shows the temperature of the thermal fluid (cooling water) and process stream as a function of reactor length using concurrent cooling.
 
-https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/ReactTemp.PNG***
+![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/ReactTemp.PNG)
 Figure X. Thermal fluid and process stream temperature as a function of reactor length.
 
 The reactor has a volume of   **1700 cubic meters**. The primary goal of this plant is to produce at least **100,000** metric tons of cumene per year, which means that at minimum of **97.5 kmol/hr** of cumene must be produced in the reactor. Using Aspen to simulate this process, the proposed plant was found to greatly surpass this goal with a reactor output flow rate of cumene at **146.6 kmol/hr.**
@@ -162,9 +162,10 @@ The reactor has a volume of   **1700 cubic meters**. The primary goal of this pl
 ## Separation Process
 
 The overall separations process occurs directly after the reaction vessel in one flash separator and two distillation columns. Exiting from the reactor are five components, propylene, propane, benzene, DIPB, and cumene. A flash separator (Flashsep) is first needed to evaporate the propylene and propane, which have respective boiling points of -47.6 °C and -42 °C. The separator is 5.2 m tall and 1 m in diameter. <br>
-The first distillation tower (T-101) separates the propylene, propane, and benzene from the cumene and DIPB. From the reboiler, much of the unreacted benzene is recycled back into the beginning of the production process. This lowers both the waste and raw material cost. This carbon steel constructed tower is 26.5 m tall and 1.06 m in diameter, with a total reboiler and total condenser. There are 29 stages with 27 carbon steel sieve trays. <br>
-From the bottom of T-101, cumene and DIPB enter a second distillation tower (T-101) in order to purify cumene above 99.5 mole percent. This column is also constructed of carbon steel. The dimensions are 30.5 m in height and 1.22 m in diameter, with 17 stages and 15 carbon steel sieve trays. Since cumene has a lower boiling point compared to DIPB,  it exists out the top of the column.<br>
+The main goal of the first distillation tower (T-101) is to separate benzene for recycle. This lowers both the waste and raw material cost. T-101 is carbon steel constructed tower is 26.5 m tall and 1.06 m in diameter, with a total reboiler and total condenser. There are 29 stages with 27 carbon steel sieve trays. <br>
+From the bottom of T-101, cumene and DIPB enter a second distillation tower (T-101) in order to purify cumene above 99.5 weight percent. This column is also constructed of carbon steel. The dimensions are 30.5 m in height and 1.22 m in diameter, with 17 stages and 15 carbon steel sieve trays. Since cumene has a lower boiling point compared to DIPB,  it exits out the top of the column.<br>
 
+The separation process was optimized in Aspen. The number of stages were determined by examining the concentration changes on each tray. If a comparatively small amount of concentration change was observed on a tray, it got removed. Then, using a DSTW distillation column, the inlet information and number of stages was inputted and Aspen provided the optimum reflux ratio and distillation to feed ratio.
 
 # Conclusion
 
