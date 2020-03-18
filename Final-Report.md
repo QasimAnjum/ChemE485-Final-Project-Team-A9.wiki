@@ -3,7 +3,7 @@
 
 __To whom it may concern,__
 
-__The enclosed report encompasses our design team's estimation of the minimum price such that the construction and operation of a new plant, which will produce 100,000 metric tons/yr of cumene, will be profitable. Our team designed and optimized a cumene production plant to minimize the break-even price of cumene that can sustain the set up and operation costs of the plant and then compared it with the current selling price. Our estimated break-even price was approximately 1.07/kg whereas the current selling price is around 1.125/kg. Therefore, we are pleased to inform you that setting up and operating a cumene production plant is feasible and can generate decent profits.__
+__The enclosed report encompasses our design team's estimation of the minimum price such that the construction and operation of a new plant, which will produce 100,000 metric tons/yr of cumene, will be profitable. Our team designed and optimized a cumene production plant to minimize the break-even price of cumene C<sub>B</sub> that can sustain the set up and operation costs of the plant and then compared it with the current selling price. Our estimated C<sub>B</sub> was approximately 1.07/kg whereas the current selling price is around 1.125/kg. Therefore, we are pleased to inform you that setting up and operating a cumene production plant is feasible and can generate decent profits.__
 
 __Thank you for trusting and assigning this task to our team. I hope this report can help you make informed decisions.__
 
@@ -23,7 +23,7 @@ __Team A9__
                            Qasim Anjum, Brigitta Bedwell, Gabe Lozada, Dorathy Ly
 ***
 # Abstract
-Our team was delegated with the task of designing and optimizing a cumene production plant that would produce 100,000 MT/yr of cumene. The goal of the project was to optimize the cumene production plant to find the minimum break-even cumene price C <sub>B</sub> that would be able to sustain the set up and operation costs of the plant. The given plant life was 10 years and the interest rate at which the FCI was made available was 15%. Our team designed and optimized the plant around the objective of minimizing C <sub>B</sub> and approximated it to be around $1.07/kg which is lower than the current selling price of $1.125/kg. This indicates that the plant is feasible and can generate decent profits. According to our analysis, selling the cumene at $1.1/kg, which is lower than the current selling price, would result in an after-tax profit of $11.9 million over the span of 10 years.
+Our team was delegated with the task of designing and optimizing a cumene production plant that would produce 100,000 MT/yr of cumene. The goal of the project was to optimize the cumene production plant to find the minimum break-even cumene price C<sub>B</sub> that would be able to sustain the set up and operation costs of the plant. The given plant life was 10 years and the interest rate at which the FCI was made available was 15%. Our team designed and optimized the plant around the objective of minimizing C<sub>B</sub> and approximated it to be around $1.07/kg which is lower than the current selling price of $1.125/kg. This indicates that the plant is feasible and can generate decent profits. According to our analysis, selling the cumene at $1.1/kg, which is lower than the current selling price, would result in an after-tax profit of $11.9 million over the span of 10 years.
 
 ***
 
