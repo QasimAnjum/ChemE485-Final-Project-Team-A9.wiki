@@ -149,7 +149,9 @@ The reactor has a volume of   **1700 cubic meters**. It has 400 tubes, each with
 ## Separation Process
 
 The overall separations process occurs directly after the reaction vessel in one flash separator and two distillation columns. Exiting from the reactor are five components, propylene, propane, benzene, DIPB, and cumene. A flash separator (Flashsep) is first needed to evaporate the propylene and propane, which have respective boiling points of -47.6 °C and -42 °C. The separator is 5.2 m tall and 1 m in diameter. <br>
+
 The main goal of the first distillation tower (T-101) is to separate benzene for recycle. This lowers both the waste and raw material cost. T-101 is carbon steel constructed tower is 26.5 m tall and 1.06 m in diameter, with a total reboiler and total condenser. There are 29 stages with 27 carbon steel sieve trays. <br>
+
 From the bottom of T-101, cumene and DIPB enter a second distillation tower (T-101) in order to purify cumene above 99.5 weight percent. This column is also constructed of carbon steel. The dimensions are 30.5 m in height and 1.22 m in diameter, with 17 stages and 15 carbon steel sieve trays. Since cumene has a lower boiling point compared to DIPB,  it exits out the top of the column.<br>
 
 The separation process was optimized in Aspen. The number of stages were determined by examining the concentration changes on each tray. If a comparatively small amount of concentration change was observed on a tray, it got removed. Then, using a DSTW distillation column, the inlet information and number of stages was inputted and Aspen provided the optimum reflux ratio and distillation to feed ratio.
@@ -158,7 +160,9 @@ The separation process was optimized in Aspen. The number of stages were determi
 
 # Environmental, Health, and Safety
 When designing and constructing a plant, it is paramount to consider the environmental, health, and safety aspects of the facility. This cumene plant utilizes and/or creates six different chemical species: benzene, propylene, DIPB, propane, cumene, and water. All the compounds enter various streams and processing equipment under a wide range of temperatures and pressures. In the industrial workplace, cumene exposure is considered low because the production and reactions occur in closed systems [4]. However, special care should be taken when handling any chemicals, especially those that are volatile and exposed to high temperatures, such as benzene, cumene, and DIPB.<br>
+
 The greatest concern is the high flammability of benzene, propylene, propane, and cumene. This can be mitigated by closely monitoring temperatures and pressures throughout the plant and ensuring that the cooling water flow is adequate to keep temperatures inside the plant equipment well controlled. Additionally, all the compounds excluding water are known skin, eye, and organ irritants. Keeping the plant well-ventilated, using explosion-proof equipment, and having access to the proper PPE, eyewash facilities, and safety showers will lessen much of the risk. <br>
+
 Cumene, the primary product of interest in the plant, is also extremely toxic to aquatic organisms. Its production and storage should be kept well maintained. It is suggested to store cumene in locked, well-ventilated place with a tightly closed lid. 
 
 ***
