@@ -3,7 +3,7 @@
 
 __To whom it may concern,__
 
-__The enclosed report encompasses our design team's estimation of the minimum price such that the construction and operation of a new plant, which will produce 100,000 metric tons/yr of cumene, will be profitable. Our team designed and optimized a cumene production plant to minimize the break-even price of cumene C<sub>B</sub> that can sustain the set up and operation costs of the plant and then compared it with the current selling price. Our estimated C<sub>B</sub> was approximately 1.07/kg whereas the current selling price is around 1.125/kg. Therefore, we are pleased to inform you that setting up and operating a cumene production plant is feasible and can generate decent profits.__
+__The enclosed report encompasses our design team's estimation of the minimum price such that the construction and operation of a new plant, which will produce 100,000 metric tons/yr of cumene, will be profitable. Our team designed and optimized a cumene production plant to minimize the break-even price of cumene C<sub>B</sub> that can sustain the set up and operation costs of the plant and then compared it with the current selling price. Our estimated C<sub>B</sub> was approximately 1.07/kg whereas the current selling price is around 1.125/kg [1]. Therefore, we are pleased to inform you that setting up and operating a cumene production plant is feasible and can generate decent profits.__
 
 __Thank you for trusting and assigning this task to our team. I hope this report can help you make informed decisions.__
 
@@ -52,11 +52,11 @@ Our team was delegated with the task of designing and optimizing a cumene produc
 ***
 
 # Introduction
-Isopropylbenzene, more commonly referred to as cumene, is an important chemical in the chemical engineering industry. Its production accounts for the second-largest benzene market use, accounting for roughly 20% of benzene used in industry [1]. While cumene is not sold for use by itself, it is a crucial component in many chemical processes, specifically as a chemical intermediate in phenol and acetone, as a solvent, and as a constituent in crude oil. The conversion of benzene to cumene occurs via the following reaction kinetics: <br>
+Isopropylbenzene, more commonly referred to as cumene, is an important chemical in the chemical engineering industry. Its production accounts for the second-largest benzene market use, accounting for roughly 20% of benzene used in industry [2]. While cumene is not sold for use by itself, it is a crucial component in many chemical processes, specifically as a chemical intermediate in phenol and acetone, as a solvent, and as a constituent in crude oil. The conversion of benzene to cumene occurs via the following reaction kinetics: <br>
 
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/Reactionkineticsfinalreport.PNG) 
 
-According to Grand View Research, the global cumene market in 2016 was worth $18.8 billion [2] and is expected to grow through the year 2025 and beyond. Our team was tasked with designing and optimizing a cumene production plant to estimate the minimum break-even price of cumene, C<sub>B</sub>, which could sustain the set up and operation costs of the plant. We were also tasked with comparing C<sub>B</sub> to the current selling price of cumene to analyze whether the process was feasible or not.  In order to do so, we designed and optimized our cumene production plant around minimizing C<sub>B</sub>. We used the equation below as our objective function to find the minimum C<sub>B</sub>: <br>
+According to Grand View Research, the global cumene market in 2016 was worth $18.8 billion [3] and is expected to grow through the year 2025 and beyond. Our team was tasked with designing and optimizing a cumene production plant to estimate the minimum break-even price of cumene, C<sub>B</sub>, which could sustain the set up and operation costs of the plant. We were also tasked with comparing C<sub>B</sub> to the current selling price of cumene to analyze whether the process was feasible or not.  In order to do so, we designed and optimized our cumene production plant around minimizing C<sub>B</sub>. We used the equation below as our objective function to find the minimum C<sub>B</sub>: <br>
 
 (Cumene Produced per Year) (C<sub>B</sub>) = Annuity Value of Total Installed Cost + Annual Cost of Raw Materials + Annual Utility Cost - Annual Revenue from Byproducts - Annual Credit from Fuel Gas and Steam <br>
 
@@ -119,7 +119,7 @@ Table x. Below are the raw material costs for the plant producing 220 million lb
 
 ### Cost of Labor
 
-The cost of operating labor per year was determined based on data obtained and presented in Turton’s Analysis, Synthesis, and Design of Chemical Processes [3]. According to this text, the number of operators per shift, N<sub>OL</sub> can be calculated using the following equation: <br>
+The cost of operating labor per year was determined based on data obtained and presented in Turton’s Analysis, Synthesis, and Design of Chemical Processes [4]. According to this text, the number of operators per shift, N<sub>OL</sub> can be calculated using the following equation: <br>
 
  𝑁<sub>OL</sub>=(6.29+31.7𝑃2+0.23𝑁<sub>𝑁𝑃</sub>)0.5
 
@@ -136,7 +136,7 @@ Table x: The number of particulate processing steps are shown below. Note that p
 |Towers and Separators|3|3|
 ||**Total**|11|
 
-Based on a P equal to zero and N<sub>NP</sub> equal to 11, the N<sub>OL</sub> is equivalent to 2.97 operators required per shift. Assuming that a typical operator works an 8-hour shift per day, 5 days per week, for 49 weeks out of the year, the number of operators needed per year is multiplied by 4.5. Rounding up, this requires the plant to employ 14 operators per year. Turton cites from the Bureau of Labor Statistics that the typical operator makes on average $59,580/yr [3]. The total cost of operating labor annually amounts to $834,120. 
+Based on a P equal to zero and N<sub>NP</sub> equal to 11, the N<sub>OL</sub> is equivalent to 2.97 operators required per shift. Assuming that a typical operator works an 8-hour shift per day, 5 days per week, for 49 weeks out of the year, the number of operators needed per year is multiplied by 4.5. Rounding up, this requires the plant to employ 14 operators per year. Turton cites from the Bureau of Labor Statistics that the typical operator makes on average $59,580/yr [4]. The total cost of operating labor annually amounts to $834,120. 
 
 ### Equipment Summary
 
@@ -167,9 +167,10 @@ As it can be seen, the plant becomes profitable during the fourth year and event
 ***
 
 # References
-[1] “Benzene Achieves Record Sales.” Ceresana Research Publishes New Market Study, Engineering Specifiers, www.engineeringspecifier.com/around-the-industry/benzene-achieves-record-sales--ceresana-research-publishes-new-market-study. <br>
-[2] Cumene Market Size & Demand: Global Industry Analysis Report, 2025. Grand View Research, www.grandviewresearch.com/industry-analysis/cumene-market. <br>
-[3] Turton, Richard. Analysis, Synthesis, and Design of Chemical Processes. 4th ed., Pearson Education International, 2018. <br>
+[1] "Price Analysis" https://m.echemi.com/productsInformation/pid_Rock35736-cumene.html 
+[2] “Benzene Achieves Record Sales.” Ceresana Research Publishes New Market Study, Engineering Specifiers, www.engineeringspecifier.com/around-the-industry/benzene-achieves-record-sales--ceresana-research-publishes-new-market-study. <br>
+[3] Cumene Market Size & Demand: Global Industry Analysis Report, 2025. Grand View Research, www.grandviewresearch.com/industry-analysis/cumene-market. <br>
+[4] Turton, Richard. Analysis, Synthesis, and Design of Chemical Processes. 4th ed., Pearson Education International, 2018. <br>
 
 ***
 
