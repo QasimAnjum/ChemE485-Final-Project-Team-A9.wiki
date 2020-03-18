@@ -123,7 +123,7 @@ Table x. Below are the raw material costs for the plant producing 220 million lb
 
 The cost of operating labor per year was determined based on data obtained and presented in Turton’s Analysis, Synthesis, and Design of Chemical Processes [3]. According to this text, the number of operators per shift, N<sub>OL</sub> can be calculated using the following equation: <br>
 
- 𝑁<sub>OL</sub>=(6.29+31.7𝑃2+0.23𝑁𝑁𝑃)0.5
+ 𝑁<sub>OL</sub>=(6.29+31.7𝑃2+0.23𝑁<sub>𝑁𝑃</sub>)0.5
 
 where P is the number of particulate processing steps and N<sub>NP</sub> is the number of non-particulate processing steps. For this analysis, P was assumed equal to zero and the N<sub>NP</sub> was determined from Table x.
 Table x: The number of particulate processing steps are shown below. Note that pumps are not included in the total N<sub>NP</sub> calculation. 
