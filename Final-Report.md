@@ -188,16 +188,16 @@ Cumene, the primary product of interest in the plant, is also extremely toxic to
 
 | Guide Word | Deviation | Cause | Consequence | Action|
 |--------------|--------------|--------------|--------------|--------------|
-| No | No flow in Hxin | Pipe blockage| mixer overfills, possible overflow | alarm and self-shut off|
-| No | No heat transfer | E-102 stopped functioning | Exothermic reaction stopped | Alarm on temperature change |
+| No | No flow in Hxin | Pipe blockage| mixer overfills, possible overflow | set-point alarm and inlet shut-off|
+| No | No heat transfer | E-102 stopped functioning | Exothermic reaction stopped | Alarm on temperature change in reactor |
 | Less of | Less flow in Reactout | Benzene feed pipe leakage |	Benzene release to environment | Proper maintenance |
 | Less of | Less pressure in Hxin | C-101 broke |Reaction slows down | Maintain spare compressor |
 | More of | More Hxin flow | Benzene is accumulating in the recycle | Mixer overflow and hazardous material release to environment | Flowmeter with alarm in Recycben |
-| More of | Increase in the temperature of Reactout | Reactor is overheating | Dangerous work conditions | High temperature alarm and self-shut off |
-| As well as | More total mass in Heat2 than Hxin | Leakage inside E-101 | Less pure product | Proper maintenance 
+| More of | Increase in the temperature of Reactout | Reactor is overheating | Dangerous work conditions | High temperature alarm on reactor and input self-shut off |
+| As well as | More total mass in Heat2 than Hxin | Leakage inside E-101 | Less pure product | Proper maintenance|
 | As well as | solid particles in Heat2 | Corrosion of E-101 | Partial blockage of valve, impure products | Periodic shut off for maintenance and inspection |
-| Part of | Reactants heat up to only 350℃ | Area is insufficient | Utility cost increases | Revise heat exchange calculations |
-| Reverse | Decrease in temperature of reactants | No reaction in reactor | No product is being made | Temperature alarm on reactor feed 
+| Part of | Reactants heat up to only 350℃ | Area is insufficient due to build-up on surface | Utility cost increases | Revise heat exchanger material |
+| Reverse | Decrease in temperature of reactants | No reaction in reactor | No product is being made | Temperature alarm on reactor feed |
 
 ***
 
