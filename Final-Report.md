@@ -99,9 +99,9 @@ Table x. Below are the raw material costs for the plant producing 220 million lb
 |Benzene|Propylene| 
 |-------|---------|
 |Price [$/lb]|Price [$/lb]|
-|0.3583384|0.095|
-|Amount Needed [lbs/yr]|Amount Needed [lb/yr]|
-|143275537.2|77113091.6|
+|0.3583|0.095|
+|Amount Needed [millions of lbs/yr]|Amount Needed [lb/yr]|
+|143.3|77113091.6|
 |Yearly Cost [$/yr]|Yearly Cost [$/yr]|
 |51341126.5|7325743.7|
 |**Total Yearly Cost [$/yr]**|
