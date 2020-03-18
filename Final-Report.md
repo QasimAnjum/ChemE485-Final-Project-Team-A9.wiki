@@ -206,11 +206,11 @@ Cumene, the primary product of interest in the plant, is also extremely toxic to
 
 | Guide Word | Deviation | Cause | Consequence | Action|
 |--------------|--------------|--------------|--------------|--------------|
-| No | No benzene in Heat2 | Compressor out of service| Less reaction | Maintain compressor/spare compressor |
+| No | No flow in Reactin | E-102 is blocked | Pressure build up | Pressure alarm and self shutdown in E-102|
 | No | No temperature change of Heat2 | Cooling water pipe blockage | Less reaction | Proper maintenance | 
 | Less | Less heat transfer | Buildup on surface of E-102 | Less reaction, lower product purity | Consider changing heat exchanger material or schedule more frequent maintenance |
 | Less | Less thermal fluid | build-up on wall of the thermal fluid pipe | Insufficient reactor inlet temperature | Flowmeter with alarm on thermal fluid flow |
-| More of | Higher temperature of stream Heat2 | Reactor temperature increases | Fire in reactor | Emergency self-shut off 
+| More of | Higher temperature of stream Heat2 | Reactor temperature increases | Fire in reactor | Emergency self-shut off |
 | More of | Higher flow rate in Heat2 | Feed valve broken | Wasting reactants | Control valve sensor alarm |
 |As well as | Thermal fluid present in Reactin | Leakage of thermal fluid | Possibly dangerous reactions, contaminated products | Proper maintenance |
 | As well as | Solid particles present in process stream | Impure feed | Blocking of reactor tubes | Raw material quality inspection |
