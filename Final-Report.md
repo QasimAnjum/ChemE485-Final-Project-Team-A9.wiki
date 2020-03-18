@@ -116,7 +116,7 @@ Based on a P equal to zero and N<sub>NP</sub> equal to 11, the N<sub>OL</sub> is
 
 ### Equipment Summary
 **Table 4.** Major Equipment Summary for Cumene Plant
-![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/equipmentsummary.png)
+![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/equipmentsummary.PNG)
 ### Cash Flow Diagrams
 
 We set the price of cumene to $1.1/kg which is higher than the minimum break-even price but lower than the current selling price of $1.125, and generated Cash Flow Diagrams to visualize how much profit can be generated over the span of 10 years. The figure below displays the Non-Discounted Discrete CFD. The Fixed Capital Investment was around $10.8 million, whereas, the the gross profit was around $5.2 million per year for 10 years.
@@ -151,7 +151,7 @@ The design of the packed bed plug flow reactor was made by taking into considera
 
 The reactor configuration such as number of tubes, diameter and length was optimized in Aspen by trial and error. The main deciding factors were to keep the reactor at a constant temperature, obtain the most conversion and keep the reactor volume as low as possible. The most restricting factor was the temperature. Since the reaction is exothermic, it gives off heat, especially closer to the inlet where the reaction is the fastest. Therefore, a reactor with higher tube diameter can not get sufficient cooling near the inlet and its temperature decreases significantly towards the outlet. After trying a wide variety of options, we found the following specifications to be the best fit: <br>
 
-**Table 4.** Optimum Reactor Specifications
+**Table 5.** Optimum Reactor Specifications
 |Volume (m<sup>3</sup>)|Length of Reactor (m)|Number of Tubes|Diameter of Tube (m)|
 |------|---------------|----------------|------|
 |1700|15|400|0.03|
