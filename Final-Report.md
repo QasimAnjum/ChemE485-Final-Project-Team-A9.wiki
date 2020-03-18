@@ -172,7 +172,7 @@ Cumene, the primary product of interest in the plant, is also extremely toxic to
 ***
 
 # References
-[1] "Price Analysis" https://m.echemi.com/productsInformation/pid_Rock35736-cumene.html 
+[1] "Price Analysis" https://m.echemi.com/productsInformation/pid_Rock35736-cumene.html  
 [2] “Benzene Achieves Record Sales.” Ceresana Research Publishes New Market Study, Engineering Specifiers, www.engineeringspecifier.com/around-the-industry/benzene-achieves-record-sales--ceresana-research-publishes-new-market-study. <br>
 [3] Cumene Market Size & Demand: Global Industry Analysis Report, 2025. Grand View Research, www.grandviewresearch.com/industry-analysis/cumene-market. <br>
 [4] Turton, Richard. Analysis, Synthesis, and Design of Chemical Processes. 4th ed., Pearson Education International, 2018. <br>
