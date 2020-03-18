@@ -109,7 +109,7 @@ The cost of operating labor per year was determined based on data obtained and p
 
 where P is the number of particulate processing steps and NNP is the number of non-particulate processing steps. For this analysis, P was assumed equal to zero and the NNP was determined from Table x.
 Table x: The number of particulate processing steps are shown below. Note that pumps are not included in the total NNP calculation. <br>
-![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/Nnp.png)
+![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/Nnpfinal.png)
 |Equipment Type|Number of Equipment|N<sub>NP</sub>|
 |--------------|-------------------|--------------|
 |Compressors|1|1|
