@@ -164,7 +164,7 @@ As it can be seen, the plant becomes profitable during the fourth year and event
 
 ***
 
-# Conclusions
+# Conclusion
 
 ***
 
