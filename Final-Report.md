@@ -68,7 +68,7 @@ We achieved this by using operating conditions that resulted in high conversion 
 The design structure of the cumene production plant was modeled using Aspen Plus V8.6 simulation software via the SRK method. In this process, liquid benzene and gaseous propylene are independently fed in two streams. The benzene feed and the benzene recycle feed get mixed in a mixer (Mixer1). The feed and recycle streams are pressurized to 41 bar in a pump (P-101) and a compressor (C-101) and then fed to a mixer (Mixer2). After the mixer, heat exchanger (E-101) uses the products from the reactor (~380℃) to heat up the reactor feed to 360℃ then heat exchanger (E-102) heats up the process stream to 380℃. The process stream then enters a packed bed reactor (R-101) with cocurrent cooling. The reactions produce cumene by the main reaction and DIPB by a side reaction. Also exiting from the reactor (R-101) are the unreacted reactants and inert propane. The process stream, after partially heating up the feed, enters the valve (Valve) where the pressure gets lowered to 1.75 bar, then a flash separator (Flashsep) allows the easily evaporated components (mainly propane) to leave the process before additional separations occur in two distillation towers. The first distillation tower (T-101) separates mainly benzene for recovery. The second distillation tower (T-102) separates the desired product (cumene) and the byproduct (DIPB).
 
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/PFDfinal.png)
-**Figure 1.** A comprehensive process flow diagram of the proposed plant created for optimizing cumene production. Included on the figure are all major pieces of equipment and process streams. 
+**Figure 1.** A comprehensive process flow diagram of the proposed plant created for optimizing cumene production. All major pieces of equipment and process streams are included. 
 
 Table 1. below relays the conventions used to represent the equipment:
 
@@ -83,11 +83,10 @@ Table 1. below relays the conventions used to represent the equipment:
 
 ## Stream Tables
 
-The compositions of the streams in Figure x are listed in Table x. The stream names listed in Table x correspond directly to the process flow diagram in Figure x. According to the Aspen simulation, cumene is produced at a rate of 11,840 kg/h  with a purity of 99.65 wt%.  
+The compositions of the streams in Figure 1. are listed below in Table 2. The stream names listed in Table 2. correspond directly to the process flow diagram in Figure 1. According to the Aspen simulation, cumene is produced at a rate of 11,840 kg/h  with a purity of 99.65 wt%.  
 
 **Table 2.** Shows the molar flow of each component, the total molar flow rate, the total mass flow rate, temperature, pressure, vapor fraction and liquid fraction of all streams.
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/Streamtable.png)
-
 
 ## Economic Analysis
 
