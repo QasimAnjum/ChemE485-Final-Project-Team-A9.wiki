@@ -217,6 +217,22 @@ Cumene, the primary product of interest in the plant, is also extremely toxic to
 | Part of | Reactants heated up to 375℃ | Amount or temperature of thermal fluid is insufficient | Less reaction | Thermal fluid flow and temperature alarm |
 | Reverse | Reactants leave at lower temperature | Cooling valve is on | Less reaction | Thermal fluid temperature alarm |
 
+| Process unit: | R-101 |
+|--------------|--------------|
+| Intention: | Turns the reactants into products using a catalyst |
+
+| Guide Word | Deviation | Cause | Consequence | Action|
+|--------------|--------------|--------------|--------------|--------------|
+| No | No propylene in Reactin | C-101 out of service | No reaction | Maintain spare compressor |
+| No | Temperature of Reactin is low | E-102 is broken | No reaction | Temperature alarm on reactor |
+| Less | Temperature of cooling water is low | Cooling water contamination with cold fluid | Colder reactor, less reaction | Proper maintenance |
+| Less | Process stream flow rate is low | Partial pipe blockage in Reactin | Pressure build up in Reactin | Pressure alarm and self-shut off in reactor |
+| More | Pressure increase in reactor | Building collapsed onto Reactout | Dangerous pressure in reactor | Proper building maintenance |
+| More | Higher than allowed reactor temperature | Cooling water valve broke | Reactor overheats | Temperature alarm and self-shut off in reactor |
+| As well as | Process stream leaks through reactor wall | Damage on reactor wall | Release of chemicals into environment | Proper maintenance |
+| As well as | Third unwanted reaction occurs | Unknown feed impurity reacts | Impure products, impurity accumulation | Feed purity control |
+| Part of | Cooler than designed cooling water | Wrong operator input | Less reaction | Create information sheet for operators |
+| Reverse | Process stream flows from the reactor to Reactin | Partial blockage in reactor | Pressure build up | Proper maintenance |
 
 
 ***
