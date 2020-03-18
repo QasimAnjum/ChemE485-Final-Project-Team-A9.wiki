@@ -199,6 +199,22 @@ Cumene, the primary product of interest in the plant, is also extremely toxic to
 | Part of | Reactants heat up to only 350℃ | Area is insufficient due to build-up on surface | Utility cost increases | Revise heat exchanger material |
 | Reverse | Decrease in temperature of reactants | No reaction in reactor | No product is being made | Temperature alarm on reactor feed |
 
+
+| Process unit: | E-102 |
+|--------------|--------------|
+| Intention: | Heats reactants up to 380℃ (reactor feed preparation) |
+
+| Guide Word | Deviation | Cause | Consequence | Action|
+|--------------|--------------|--------------|--------------|--------------|
+| No | No benzene in Heat2 | Compressor out of service| Less reaction | Maintain compressor/spare compressor |
+| No | No temperature change of Heat2 | Cooling water pipe blockage | Less reaction | Proper maintenance | 
+| Less | Less heat transfer | Buildup on surface of E-102 | Less reaction, lower product purity | Consider changing heat exchanger material or schedule more frequent maintenance |
+| Less | Less thermal fluid | build-up on wall of the thermal fluid pipe | Insufficient reactor inlet temperature | Flowmeter with alarm on thermal fluid flow |
+| More of | Higher temperature of stream Heat2 | Reactor temperature increases | Fire in reactor | Emergency self-shut off 
+| More of | Higher flow rate in Heat2 | Feed valve broken | Wasting reactants | Control valve sensor alarm |
+
+
+
 ***
 
 # Equations
