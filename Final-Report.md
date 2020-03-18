@@ -157,7 +157,8 @@ The design of the packed bed plug flow reactor was made by taking into considera
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/ReactTemp.PNG)
 Figure X. Thermal fluid and process stream temperature as a function of reactor length.
 
-The reactor has a volume of   **1700 cubic meters**. The primary goal of this plant is to produce at least **100,000** metric tons of cumene per year, which means that at minimum of **97.5 kmol/hr** of cumene must be produced in the reactor. Using Aspen to simulate this process, the proposed plant was found to greatly surpass this goal with a reactor output flow rate of cumene at **146.6 kmol/hr.**
+The reactor configuration such as number of tubes, diameter and length was optimized in Aspen by trial and error. The main deciding factors were to keep the reactor at a constant temperature, obtain the most conversion and keep the reactor volume as low as possible. The most restricting factor was the temperature. Since the reaction is exothermic, it gives off heat, especially closer to the inlet where the reaction is the fastest. Therefore, a reactor with higher tube diameter can not get sufficient cooling near the inlet and its temperature decreases significantly towards the outlet. After trying a wide variety of options, the following was found to be the best fit: <br>
+The reactor has a volume of   **1700 cubic meters**. It has 400 tubes, each with 0.03 meter diameter and the reactor length is 15 meter. 
 
 ## Separation Process
 
