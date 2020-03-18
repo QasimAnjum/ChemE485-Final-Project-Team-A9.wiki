@@ -115,7 +115,8 @@ where P is the number of particulate processing steps and N<sub>NP</sub> is the 
 Based on a P equal to zero and N<sub>NP</sub> equal to 11, the N<sub>OL</sub> is equivalent to 2.97 operators required per shift. Assuming that a typical operator works an 8-hour shift per day, 5 days per week, for 49 weeks out of the year, the number of operators needed per year is multiplied by 4.5. Rounding up, this requires the plant to employ 14 operators per year. Turton cites from the Bureau of Labor Statistics that the typical operator makes on average $59,580/yr [4]. The total cost of operating labor annually amounts to $834,120. 
 
 ### Equipment Summary
-
+**Table 4.** Major Equipment Summary for Cumene Plant
+![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/equipmentsummary.png)
 ### Cash Flow Diagrams
 
 We set the price of cumene to $1.1/kg which is higher than the minimum break-even price but lower than the current selling price of $1.125, and generated Cash Flow Diagrams to visualize how much profit can be generated over the span of 10 years. The figure below displays the Non-Discounted Discrete CFD. The Fixed Capital Investment was around $10.8 million, whereas, the the gross profit was around $5.2 million per year for 10 years.
