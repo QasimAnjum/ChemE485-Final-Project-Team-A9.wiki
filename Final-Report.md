@@ -117,8 +117,8 @@ Table x: The number of particulate processing steps are shown below. Note that p
 |Mixers|2|2|
 |Pumps|3|0|
 |Reactors|1|1|
-|Towers and Separators|4|4|
-||**Total**|12|
+|Towers and Separators|3|3|
+||**Total**|11|
 
 Based on a P equal to zero and NNP equal to 11, the NOL is equivalent to 2.97 operators required per shift. Assuming that a typical operator works an 8-hour shift per day, 5 days per week, for 49 weeks out of the year, the number of operators needed per year is multiplied by 4.5. Rounding up, this requires the plant to employ 14 operators per year. Turton cites from the Bureau of Labor Statistics that the typical operator makes on average $59,580/yr [1]. The total cost of operating labor annually amounts to $834,120. 
 ### Investment and Equipment Summary
