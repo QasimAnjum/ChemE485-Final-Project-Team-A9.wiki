@@ -159,7 +159,7 @@ The separation process was optimized in Aspen. The number of stages were determi
 ***
 
 # Environmental, Health, and Safety
-When designing and constructing a plant, it is paramount to consider the environmental, health, and safety aspects of the facility. This cumene plant utilizes and/or creates six different chemical species: benzene, propylene, DIPB, propane, cumene, and water. All the compounds enter various streams and processing equipment under a wide range of temperatures and pressures. In the industrial workplace, cumene exposure is considered low because the production and reactions occur in closed systems [4]. However, special care should be taken when handling any chemicals, especially those that are volatile and exposed to high temperatures, such as benzene, cumene, and DIPB.<br>
+When designing and constructing a plant, it is paramount to consider the environmental, health, and safety aspects of the facility. This cumene plant utilizes and/or creates six different chemical species: benzene, propylene, DIPB, propane, cumene, and water. All the compounds enter various streams and processing equipment under a wide range of temperatures and pressures. In the industrial workplace, cumene exposure is considered low because the production and reactions occur in closed systems [5]. However, special care should be taken when handling any chemicals, especially those that are volatile and exposed to high temperatures, such as benzene, cumene, and DIPB.<br>
 
 The greatest concern is the high flammability of benzene, propylene, propane, and cumene. This can be mitigated by closely monitoring temperatures and pressures throughout the plant and ensuring that the cooling water flow is adequate to keep temperatures inside the plant equipment well controlled. Additionally, all the compounds excluding water are known skin, eye, and organ irritants. Keeping the plant well-ventilated, using explosion-proof equipment, and having access to the proper PPE, eyewash facilities, and safety showers will lessen much of the risk. <br>
 
@@ -176,6 +176,7 @@ Cumene, the primary product of interest in the plant, is also extremely toxic to
 [2] “Benzene Achieves Record Sales.” Ceresana Research Publishes New Market Study, Engineering Specifiers, www.engineeringspecifier.com/around-the-industry/benzene-achieves-record-sales--ceresana-research-publishes-new-market-study. <br>
 [3] Cumene Market Size & Demand: Global Industry Analysis Report, 2025. Grand View Research, www.grandviewresearch.com/industry-analysis/cumene-market. <br>
 [4] Turton, Richard. Analysis, Synthesis, and Design of Chemical Processes. 4th ed., Pearson Education International, 2018. <br>
+[5] “Cumene: Uses, Benefits, and Chemical Safety Facts.” ChemicalSafetyFacts.org, 12 Mar. 2020, www.chemicalsafetyfacts.org/cumene/#safety-information. <br>
 
 ***
 
