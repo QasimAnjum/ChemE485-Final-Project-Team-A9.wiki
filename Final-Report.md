@@ -183,12 +183,17 @@ Cumene, the primary product of interest in the plant, is also extremely toxic to
 # Appendix
 
 | Process unit: | E-101 |
+|--------------|--------------|
 | Intention: | Heats reactants up to 360℃ (reactor feed preparation) |
+
 | Guide Word | Deviation | Cause | Consequence | Action|
 |--------------|--------------|--------------|--------------|--------------|
 | No | No flow in Hxin | Pipe blockage| mixer overfills, possible overflow | alarm and self-shut off|
-
-
+| No | No heat transfer | E-102 stopped functioning | Exothermic reaction stopped | Alarm on temperature change |
+| Less of | Less flow in Reactout | Benzene feed pipe leakage |	Benzene release to environment | Proper maintenance |
+| Less of | Less pressure in Hxin | C-101 broke |Reaction slows down | Maintain spare compressor |
+| More of | More Hxin flow | Benzene is accumulating in the recycle | Mixer overflow and hazardous material release to environment | Flowmeter with alarm in Recycben |
+More of | 
 ***
 
 # Equations
