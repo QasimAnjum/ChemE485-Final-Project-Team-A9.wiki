@@ -86,7 +86,7 @@ The stream names listed in Table corresponds directly to the process flow diagra
 
 Table #:
 
-**Insert table here**
+![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/Streamtable.png)
 
 ## Reactor Process
 
