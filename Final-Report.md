@@ -53,7 +53,7 @@ Our team was delegated with the task of designing and optimizing a cumene produc
 
 # Introduction
 Isopropylbenzene, more commonly referred to as cumene, is an important chemical in the chemical engineering industry. Its production accounts for the second-largest benzene market use, accounting for roughly 20% of benzene used in industry [1]. While cumene is not sold for use by itself, it is a crucial component in many chemical processes, specifically as a chemical intermediate in phenol and acetone, as a solvent, and as a constituent in crude oil. The conversion of benzene to cumene occurs via the following reaction kinetics: <br>
-![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/Reactionkineticsfinalreport.png)
+![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/Reactionkineticsfinalreport.png) <br>
 According to Grand View Research, the global cumene market in 2016 was worth $18.8 billion [2] and is expected to grow through the year 2025 and beyond.Our team was tasked with designing and optimizing a cumene production plant to estimate the minimum break-even price of cumene, C<sub>B</sub>, which could sustain the set up and operation costs of the plant. We were also tasked with comparing C<sub>B</sub> to the current selling price of cumene to analyze whether the process was feasible or not.  In order to do so, we designed and optimized our cumene production plant around minimizing C<sub>B</sub>. We used the equation below as our objective function to find the minimum C<sub>B</sub>. <br>
 
 (Cumene Produced per Year) (CB) = Annuity Value of Total Installed Cost + Annual Cost of Raw Materials + Annual Utility Cost - Annual Revenue from Byproducts - Annual Credit from Fuel Gas and Steam <br>
