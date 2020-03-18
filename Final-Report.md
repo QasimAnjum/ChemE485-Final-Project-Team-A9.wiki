@@ -112,7 +112,7 @@ Below are the raw material costs for the plant producing 220462000 lbs of cumene
 The cost of operating labor per year was determined based on data obtained and presented in Turton’s Analysis, Synthesis, and Design of Chemical Processes [1]. According to this text, the number of operators per shift, NOL can be calculated using the following equation: 𝑁𝑂𝐿=(6.29+31.7𝑃2+0.23𝑁𝑁𝑃)0.5
 
 where P is the number of particulate processing steps and NNP is the number of non-particulate processing steps. For this analysis, P was assumed equal to zero and the NNP was determined from Table x.
-
+Table x: The number of particulate processing steps are shown below. Note that pumps are not included in the total NNP calculation. <br>
 ### Investment and Equipment Summary
 
 ### Cash Flow Diagrams
