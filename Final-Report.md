@@ -86,11 +86,6 @@ The compositions of the streams in Figure x are listed in Table x. The stream na
 Table #. Shows the molar flow of each component, the total molar flow rate, the total mass flow rate, temperature, pressure, vapor fraction and liquid fraction of all streams.
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/Streamtable.png)
 
-## Reactor Process
-
-The design of the packed bed plug flow reactor was made by taking into consideration important factors such as reaction kinetics, temperature, pressure drop, and coolant fluid. Water was chosen for the coolant fluid due to its ease of availability, efficiency in cooling, and low cost. Concurrent cooling was found to be more effective because the coolest temperature of the cooling water is at the inlet side of the reactor. The reactor needs the most cooling at the inlet side of the reactor because the reaction rate is the highest at the inlet due to high reactant concentration. Therefore, concurrent cooling was found to be the best fit. Countercurrent cooling was also tested and found unfit for the process. Figure x shows the temperature of the thermal fluid (cooling water) and process stream as a function of reactor length using concurrent cooling.
-
-The reactor has a volume of   **1700 cubic meters**. The primary goal of this plant is to produce at least **100,000** metric tons of cumene per year, which means that at minimum of **97.5 kmol/hr** of cumene must be produced in the reactor. Using Aspen to simulate this process, the proposed plant was found to greatly surpass this goal with a reactor output flow rate of cumene at **146.6 kmol/hr.**
 
 ## Separation Process
 
@@ -162,7 +157,15 @@ As it can be seen, the plant becomes profitable during the fourth year and event
 
 # Discussion
 
-***
+## Reactor Process
+
+The design of the packed bed plug flow reactor was made by taking into consideration important factors such as reaction kinetics, temperature, pressure drop, and coolant fluid. Water was chosen for the coolant fluid due to its ease of availability, efficiency in cooling, and low cost. Concurrent cooling was found to be more effective because the coolest temperature of the cooling water is at the inlet side of the reactor. The reactor needs the most cooling at the inlet side of the reactor because the reaction rate is the highest at the inlet due to high reactant concentration. Therefore, concurrent cooling was found to be the best fit. Countercurrent cooling was also tested and found unfit for the process. Figure x shows the temperature of the thermal fluid (cooling water) and process stream as a function of reactor length using concurrent cooling.
+
+https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/ReactTemp.PNG***
+Figure X. Thermal fluid and process stream temperature as a function of reactor length.
+
+The reactor has a volume of   **1700 cubic meters**. The primary goal of this plant is to produce at least **100,000** metric tons of cumene per year, which means that at minimum of **97.5 kmol/hr** of cumene must be produced in the reactor. Using Aspen to simulate this process, the proposed plant was found to greatly surpass this goal with a reactor output flow rate of cumene at **146.6 kmol/hr.**
+
 
 # Conclusion
 
