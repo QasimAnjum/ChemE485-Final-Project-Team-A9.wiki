@@ -119,19 +119,19 @@ Based on a P equal to zero and NNP equal to 14, the NOL is equivalent to 3.01 op
 
 ### Cash Flow Diagrams
 
-The figure below shows the Non-Discounted Discrete CFD. The Fixed Capital Investment was around $10.8 million. Whereas, the the gross profit was around $7.7 million per year for 10 years.
+We set the price of cumene to $1.1/kg which is higher than the minimum break-even price but lower than the current selling price and generated Cash Flow Diagrams to visualize how much profit can be generated over the span of 10 years. The figure below shows the Non-Discounted Discrete CFD. The Fixed Capital Investment was around $10.8 million, whereas, the the gross profit was around $5.2 million per year for 10 years.
 
-![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/NondiscountedDiscreteCFD.png)
+![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/NonDiscountedDiscreteCFD.png)
 
-Next, we used the 5 year MACRS method to calculate depreciation and use an interest rate of 15% to generate a Discounted Discrete CFD. The results are relayed in the figure below.
+Next, we used the 5 year MACRS method to calculate depreciation and used an interest rate of 15% to generate a Discounted Discrete CFD. The results are relayed in the figure below.
 
-![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/DiscreteDiscountedCFD.png)
+![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/DiscountedDiscreteCFD.png)
 
-Lastly, we calculate the after tax profit (tax rate of 40%) and made an After-Tax Discounted Cumulative CFD.
+Lastly, we calculated the after tax profit (tax rate of 23%) and made an After-Tax Discounted Cumulative CFD.
 
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/DiscountedCumulativeCFD.png)
 
-As it can be seen, the plant becomes profitable during the third year and eventually makes around $16.5 million after-tax profit.
+As it can be seen, the plant becomes profitable during the fourth year and eventually makes around $11.9 million after-tax profit over the span of 10 years.
 
 ***
 
