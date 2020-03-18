@@ -175,6 +175,13 @@ Cumene, the primary product of interest in the plant, is also extremely toxic to
 
 # Appendix
 
+| Process unit: | E-101 |
+| Intention: | Heats reactants up to 360℃ (reactor feed preparation) |
+| Guide Word | Deviation | Cause | Consequence | Action|
+|--------------|--------------|--------------|--------------|--------------|
+| No | No flow in Hxin | Pipe blockage| mixer overfills, possible overflow | alarm and self-shut off|
+
+
 ***
 
 # Equations
