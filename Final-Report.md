@@ -94,7 +94,7 @@ The design of the packed bed plug flow reactor was made by taking into considera
 
 The overall separations process occurs directly after the reaction vessel in one flash separator and two distillation columns. Exiting from the reactor are five components, propylene, propane, benzene, DIPB, and cumene. A flash separator (Flashsep) is first needed to evaporate the propylene and propane, which have respective boiling points of -47.6 °C and -42 °C. The separator is 5.2 m tall and 1 m in diameter. <br>
 The first distillation tower (T-101) separates the propylene, propane, and benzene from the cumene and DIPB. From the reboiler, much of the unreacted benzene is recycled back into the beginning of the production process. This lowers both the waste and raw material cost. This carbon steel constructed tower is 26.5 m tall and 1.06 m in diameter, with a total reboiler and total condenser. There are 29 stages with 27 carbon steel sieve trays. <br>
-From the bottom of T-101, cumene and DIPB enter a second distillation tower (T-101) in order to purify cumene above WHAT PERCENT. This column is also constructed of carbon steel. The dimensions are 30.5 m in height and 1.22 m in diameter, with 17 stages and 15 carbon steel sieve trays. Since cumene has a lower boiling point compared to DIPB,  it exists out the top of the column.<br>
+From the bottom of T-101, cumene and DIPB enter a second distillation tower (T-101) in order to purify cumene above 99.5 mole percent. This column is also constructed of carbon steel. The dimensions are 30.5 m in height and 1.22 m in diameter, with 17 stages and 15 carbon steel sieve trays. Since cumene has a lower boiling point compared to DIPB,  it exists out the top of the column.<br>
 
 
 ## Economic Analysis
