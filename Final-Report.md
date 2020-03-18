@@ -100,12 +100,12 @@ Table x. Below are the raw material costs for the plant producing 220 million lb
 |-------|---------|
 |Price [$/lb]|Price [$/lb]|
 |0.3583|0.095|
-|Amount Needed [millions of lbs/yr]|Amount Needed [lb/yr]|
-|143.3|77113091.6|
-|Yearly Cost [$/yr]|Yearly Cost [$/yr]|
-|51341126.5|7325743.7|
-|**Total Yearly Cost [$/yr]**|
-|58666870.2|
+|Amount Needed [millions of lbs/yr]|Amount Needed [millions of lb/yr]|
+|143.3|77.11|
+|Yearly Cost [millions of $/yr]|Yearly Cost [millions of $/yr]|
+|51.34|7.325|
+|**Total Yearly Cost [millions of $/yr]**|
+|58.67|
 
 ### Cost of Labor
 
