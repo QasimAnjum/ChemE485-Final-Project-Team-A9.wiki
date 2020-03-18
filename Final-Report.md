@@ -65,7 +65,7 @@ _References_
 
 The design structure of the cumene production plant was modeled using Aspen Plus V8.6 simulation software via the SRK method. In this process, liquid benzene and gaseous propylene are independently fed in two streams. The benzene feed and the benzene recycle feed get mixed in a mixer (Mixer1). The feed and recycle streams are pressurized to 41 bar in a pump (P-101) and a compressor (C-101) and then fed to a mixer (Mixer2). After the mixer, heat exchanger (E-101) uses the products from the reactor (~370℃) to heat up the reactor feed to 360℃ then heat exchanger (E-102) heats up the process stream to 380℃. The process stream then enters a packed bed reactor (R-101) with cocurrent cooling. The reactions produce cumene by the main reaction and DIPB by a side reaction. Also exiting from the reactor (R-101) are the unreacted reactants and inert propane. The process stream, after partially heating up the feed, enters the valve (Valve) where the pressure gets lowered to 1.75 bar, then a flash separator (Flashsep) allows the easily evaporated components (mainly propane) to leave the process before additional separations occur in two distillation towers. The first distillation tower (T-101) separates mainly benzene for recovery. The second distillation tower (T-102) separates the desired product (cumene) and the byproduct (DIPB).
 
-![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/ProPfd.png)
+![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/ProPfd.PNG)
 
 Figure x: This is a comprehensive process flow diagram of the proposed plant created for optimizing cumene production. Included on the figure are all major pieces of equipment and process streams. Note that the following conventions are used to represent equipment: C – compressor, P – pump, E – heat exchanger, R – reactor, and T – distillation tower.
 
@@ -113,6 +113,8 @@ The cost of operating labor per year was determined based on data obtained and p
 
 where P is the number of particulate processing steps and NNP is the number of non-particulate processing steps. For this analysis, P was assumed equal to zero and the NNP was determined from Table x.
 Table x: The number of particulate processing steps are shown below. Note that pumps are not included in the total NNP calculation. <br>
+![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/Nnp.PNG)
+Based on a P equal to zero and NNP equal to 14, the NOL is equivalent to 3.01 operators required per shift. Assuming that a typical operator works an 8-hour shift per day, 5 days per week, for 49 weeks out of the year, the number of operators needed per year is multiplied by 4.5. Rounding up, this requires the plant to employ 14 operators per year. Turton cites from the Bureau of Labor Statistics that the typical operator makes on average $59,580/yr [1]. The total cost of operating labor annually amounts to $834,120. 
 ### Investment and Equipment Summary
 
 ### Cash Flow Diagrams
