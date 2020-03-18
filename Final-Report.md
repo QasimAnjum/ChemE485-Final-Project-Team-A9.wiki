@@ -29,33 +29,22 @@ Our team was delegated with the task of designing and optimizing a cumene produc
 
 # Table of Contents
 
-_Abstract_
-
-_Problem Statement_
-
-_Process Description_
-
-_Process Flow Diagram_
-
-_Separations Process_
-
-_Reactor Process_
-
-_Economic Analysis_
-
-_Fixed Capital Investment (cost of land, equipment)_
-
-_Capital Costs (raw materials, chemicals, labor, utilities, etc.)_
-
-_Order of Magnitude Estimate_
-
-_Discounted Cash Flow_
-
-_Health, Environmental, and Safety_
-
-_Conclusions and Recommendations_
- 
-_References_
+|Table of Contents|
+|-----------------|
+|_Abstract_|
+|_Problem Statement_|
+|_Process Description_|
+|_Process Flow Diagram_|
+|_Separations Process_|
+|_Reactor Process_|
+|_Economic Analysis_|
+|_Fixed Capital Investment (cost of land, equipment)_|
+|_Capital Costs (raw materials, chemicals, labor, utilities, etc.)_|
+|_Order of Magnitude Estimate_|
+|_Discounted Cash Flow_|
+|_Health, Environmental, and Safety_|
+|_Conclusions and Recommendations_|
+|_References_|
 
 ***
 
@@ -67,7 +56,14 @@ The design structure of the cumene production plant was modeled using Aspen Plus
 
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/ProPfd.png)
 
-Figure x: This is a comprehensive process flow diagram of the proposed plant created for optimizing cumene production. Included on the figure are all major pieces of equipment and process streams. Note that the following conventions are used to represent equipment: C – compressor, P – pump, E – heat exchanger, R – reactor, and T – distillation tower.
+Figure x: This is a comprehensive process flow diagram of the proposed plant created for optimizing cumene production. Included on the figure are all major pieces of equipment and process streams. Note that the following conventions are used to represent equipment: 
+|Equipment Convention|
+|--------------------|
+|C – compressor|
+|P – pump|
+|E – heat exchanger|
+|R – reactor|
+|T – distillation tower|
 
 ### Stream Tables
 
