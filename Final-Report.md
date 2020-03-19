@@ -150,29 +150,30 @@ Based on a P equal to zero and N<sub>NP</sub> equal to 11, the N<sub>OL</sub> is
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/EquipmentSummary.png)
 ### Cash Flow Diagrams
 
-We set the price of cumene to $1.1/kg which is higher than the minimum break-even price but lower than the current selling price of $1.125, and generated Cash Flow Diagrams to visualize how much profit can be generated over the span of 10 years. The figure below displays the Non-Discounted Discrete CFD. The Fixed Capital Investment was around $10.8 million, whereas, the the gross profit was around $9.7 million per year for 10 years.
+We set the price of cumene to $1.1/kg which is higher than the minimum break-even price but lower than the current selling price of $1.125, and generated Cash Flow Diagrams to visualize how much profit can be generated over the span of 10 years. The figure below displays the Non-Discounted Discrete CFD. The Fixed Capital Investment was around $11.06 million, whereas, the the gross profit was around $4.67 million per year for 10 years.
 
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/NonDiscountedDiscreteCFD.png)
-**Figure 2.** A Non-Discounted Discrete Cash Flow Diagram
+**Figure 2.** Non-Discounted Discrete Cash Flow Diagram
 
 Next, we used the 5 year MACRS method to calculate depreciation and used an interest rate of 15% to generate a Discounted Discrete CFD. The results are relayed in the figure below.
 
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/DiscountedDiscreteCFD.png)
-**Figure 3.** A Discounted Discrete Cash Flow Diagram
+**Figure 3.** Discounted Discrete Cash Flow Diagram
 
 Lastly, we calculated the after tax profit (tax rate of 23%) and made an After-Tax Discounted Cumulative CFD.
 
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/DiscountedCumulativeCFD.png)
-**Figure 4.** A Discounted Cumulative Cash Flow Diagram
+**Figure 4.** Discounted Cumulative Cash Flow Diagram
 
-As it can be seen, the plant becomes profitable during the fourth year and eventually makes around $11.9 million after-tax profit over the span of 10 years.
+As it can be seen, the plant becomes profitable during the fourth year and eventually makes around $9.5 million after-tax profit over the span of 10 years.
 
 ***
 
 # Discussion
 
 ## Theoretical Approach
-  To get a better understanding of what to expect from our reactor, we chose to model the pressure variation along the length of our reactor with the ergun equation shown below. 
+  To get a better understanding of what to expect from our reactor, we chose to model the pressure variation along the length of our reactor with the Ergun equation shown below. 
+
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/Ergunequation.png)
 
 Details of the equation are in the appendices. We also utilized theoretical temperature and concentration variations with respect to reactor length equations to help us further optimize our reactor. The other two equations can be found in the appendix as well. Below are the theoretical graphs that were developed. 
@@ -182,15 +183,17 @@ Details of the equation are in the appendices. We also utilized theoretical temp
 
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/Temperaturevsreactlength.png)
 **Figure 6.** Theoretical Temperature variation along the length of the reactor
+
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/Concentrationvsreactlength.png)
 **Figure 7.** Theoretical Concentration variation along the length of the reactor
 
 From this, as well as trial and error with Aspen simulation, we were able to pinpoint optimal conditions. The Ergun equations predicted neglible pressure drop when running our reactor at 40 bar, however through Aspen simulation runs we found that 41 bar, and 380K gave us the optimal yield of cumene production. Below is a graph generated with aspen runs at constant pressures of 39, 40, and 41 bar while varying temperature from 300-400C. 
 
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/Cumenevs.Reactorlength.png)
-**Figure 8. ** Aspen Cumene production at different pressures and temperatures. 
+**Figure 8.** Aspen Cumene production at different pressures and temperatures. 
 
-The optimal yield of cumene was based off of what we could converge in Aspen simulation, as well as general costs to maintain the conditions. We found that running our reactor at a pressure of 41 bar, and temperature of 380K to be the most profitable and achievable. To confirm the performance of our reactor, we generated the concentration variations along the reactor length to see how they compare to what we theorized. 
+The optimal yield of cumene was based off of what we could converge in Aspen simulation, as well as general costs to maintain the conditions. We found that running our reactor at a pressure of 41 bar, and temperature of 380K to be the most profitable and achievable. To confirm the performance of our reactor, we generated the concentration variations along the reactor length to see how they compare to what we theorized.
+ 
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/ReactorComposition.png)
 **Figure 9. ** Aspen Reactor Composition along the length of the reactor.
 
@@ -202,7 +205,7 @@ The design of the packed bed plug flow reactor was made by taking into considera
 
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/ReactTemp.PNG)
 **Figure 5.** Thermal fluid and process stream temperature as a function of reactor length.
-)
+
 The reactor configuration such as number of tubes, diameter and length was optimized in Aspen by trial and error. The main deciding factors were to keep the reactor at a constant temperature, obtain the most conversion and keep the reactor volume as low as possible. The most restricting factor was the temperature. Since the reaction is exothermic, it gives off heat, especially closer to the inlet where the reaction is the fastest. Therefore, a reactor with higher tube diameter can not get sufficient cooling near the inlet and its temperature decreases significantly towards the outlet. After trying a wide variety of options, we found the following specifications to be the best fit: <br>
 
 **Table 5.** Optimum Reactor Specifications
