@@ -71,7 +71,6 @@ The design structure of the cumene production plant was modeled using Aspen Plus
 **Figure 1.** A comprehensive process flow diagram of the proposed plant created for optimizing cumene production. All major pieces of equipment and process streams are included. 
 
 Table 1. below relays the conventions used to represent the equipment:
-
 **Table 1.** Equipment Convention
 |Equipment Convention|
 |--------------------|
@@ -87,7 +86,7 @@ Table 1. below relays the conventions used to represent the equipment:
 The compositions of the streams in Figure 1 are listed below in Table 2. According to the Aspen simulation, cumene is produced at a rate of 12,950 kg/h (103,600 metric tons/year) with a purity of 99.7 wt%. Therefore, the production and purity goals have been met. 
 
 **Table 2.** Shows the molar flow of each component, the total molar flow rate, the total mass flow rate, temperature, pressure, vapor fraction and liquid fraction of all streams.
-
+![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/Strtblexcel.png)
 
 ## Economic Analysis
 
