@@ -111,6 +111,7 @@ The compositions of the streams in Figure 1. are listed below in Table 2. The st
 
 #### Equipment Costs 
 |Equipment | Purchased Equipment Cost ($)| Bare Module Costs|
+|:---      |:---                         |:---              |
 |C-101| 685,000 | 1,650,000 |
 |E-101| 34,700 | 125,000 |
 |E-102| 15,400 | 50,600 |
