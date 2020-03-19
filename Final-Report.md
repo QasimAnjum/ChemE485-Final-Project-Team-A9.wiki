@@ -257,6 +257,21 @@ Cumene, the primary product of interest in the plant, is also extremely toxic to
 | As well as | Liquid level decreases | Mixer1 leaks on the bottom | Release of chemicals to environment | Proper maintenance |
 | Part of | Topump concentration is inconsistent | Agitator in mixer broke | Raw material wasting | Proper maintenance |
 
+| Process unit: | P-101 |
+| Intention: | Pumps liquid from Mixer1 to Mixer2 |
+|--------------|--------------|
+| Guide Word | Deviation | Cause | Consequence | Action|
+|--------------|--------------|--------------|--------------|--------------|
+| No | Tomix1 is empty | P-101 broke | Mixer1 overflows | Spare pump and level sensor |
+| No | Topump is empty | Pipe blockage | Mixer overflows | Liquid level control and proper maintenance |
+| More | Energy usage of P-101 is unexpectedly high | Pump type unfit for work | Energy is wasted | Install a more fit pump type |
+| More | P-101 is louder than normal | Piece of pump broke off and rattling inside| Loud work environment | Proper maintenance |
+| Less | P-101 is running on lowest setting | Pump is too powerful | Waste of energy due to inefficient setting | Install smaller pipe |
+| As well as | Tomix1 stream is contaminated with oil | P-101 is leaking oil | Product impurity | Periodical shut off and inspection |
+| As well as | Tomix1 is contaminated with solid particles | Pieces of P-101 are falling off | Partial pipe blockage/damage | Proper maintenance |
+| Part of | P-101 leaking process stream to environment | Pump wall damaged | Chemical release to environment | Proper maintenance, back up pump |
+| Reverse | Fluid flowing from Tomix1 to Topump | Tomix1 total blockage | Pressure build up | Periodical inspection and level alarm |
+
 | Process unit: | E-101 |
 |--------------|--------------|
 | Intention: | Heats reactants up to 360℃ (reactor feed preparation) |
