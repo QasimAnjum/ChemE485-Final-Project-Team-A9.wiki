@@ -179,7 +179,7 @@ As it can be seen, the plant becomes profitable during the fourth year and event
  
 To get a better understanding of what to expect from our reactor, we chose to model the pressure variation along the length of our reactor with the Ergun equation shown below. 
 
-![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/Ergunequation.png)
+![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/Erg.png)
 
 Details of the equation are in the appendices. We also utilized theoretical temperature and concentration variations with respect to reactor length equations to help us further optimize our reactor. The other two equations can be found in the appendix as well. Below are the theoretical graphs that were developed. 
 
@@ -441,12 +441,11 @@ HAZOP is the most widely used hazard analysis technique for chemical plants [4].
 
 # Appendix
 
-Figure A.1. Optimized reactor temperature as a function of reactor length using counter current cooling.
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/Counter-currentTemperature.PNG)
+Figure A.1. Optimized reactor temperature as a function of reactor length using counter current cooling.
 
-Figure A.2. Main flowsheet set up of cumene plant in Aspen.
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/Aspscr.png)
-
+Figure A.2. Main flowsheet set up of cumene plant in Aspen.
 ***
 
 # Equations
