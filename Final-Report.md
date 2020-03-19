@@ -95,14 +95,14 @@ The compositions of the streams in Figure 1 are listed below in Table 2. Accordi
 
 #### Raw Materials
 **Table 3.** Shows the cost of raw materials used by the cumene plant.
-|Species| Unit Cost ($/kg) | Annual Cost ([mil]$/yr)|
+|Species| Unit Cost ($/kg) | Annual Cost (million $/yr)|
 |:---   |:---           |:---               |
 |Benzene| 0.919         | 68.104|
 |Propylene|1.44| 57.899|
 
 #### Utility Costs 
 **Table 4.** Shows the utilities used by the cumene plant and their cost. 
-|Equipment| Electric Power (kW)| Cooling Water m<sup>3/hr|Medium Thermal Source (Mj/hr)|
+|Equipment| Electric Power (kW)| Cooling Water m<sup>3</sup>/hr|Medium Thermal Source (MJ/hr)|
 |:---     |:---                |:---                        |:--- |
 |C-101  |363| - | - |
 |P-101 | 36.2| - | - |
@@ -113,7 +113,7 @@ The compositions of the streams in Figure 1 are listed below in Table 2. Accordi
 
 #### Equipment Costs 
 **Table 5.** Shows the equipment costs of the cumene plant.
-|Equipment | Purchased Equipment Cost ($)| Bare Module Costs|
+|Equipment | Purchased Equipment Cost ($)| Bare Module Costs ($) |
 |:---      |:---                         |:---              |
 |C-101| 685,000 | 1,650,000 |
 |E-101| 34,700 | 125,000 |
@@ -401,11 +401,11 @@ HAZOP is the most widely used hazard analysis technique for chemical plants [4].
 | Guide Word | Deviation | Cause | Consequence | Action|
 |--------------|--------------|--------------|--------------|--------------|
 | No | Nothing enters the column | Reactor over heated | No separation takes place | Temperature control on reactor |
-| No | The column temperature is very low | Heaters broke | All components leave through Dist2fed | Temperature alarm and control system |
+| No | The column temperature is very low | Heaters E-101 and E-102 broke | All components leave through stream 17 | Temperature alarm and control system |
 | Less | Pressure decreases in T-101 | Distillation column leaking | Less separation, release of chemicals to the environment | Frequent inspection and maintenance |
-| More | Pressure increases in T-101 | Recycben stream is blocked | Product impurity increases | Proper maintenance |
-| As well as | Solid particle exiting in Dist2fed | A piece of pump broke off | Partial blockage of Dist2fed | Flowmeters to detect accumulation |
-| Part of | Compositions of Recycben and Dist2fed are less pure | Trays are weeping | Lower product purity | Pressure control system in T-101 |
+| More | Pressure increases in T-101 | Stream 16 stream is blocked | Product impurity increases | Proper maintenance |
+| As well as | Solid particle exiting in stream 17 | A piece of pump broke off | Partial blockage of stream 17 | Flowmeters to detect accumulation |
+| Part of | Compositions of stream 16 and stream 17 are less pure | Trays are weeping | Lower product purity | Pressure control system in T-101 |
 
 
 **Table 18.** HAZOP analysis for T-102.
