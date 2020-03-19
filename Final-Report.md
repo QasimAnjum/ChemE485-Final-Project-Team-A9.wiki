@@ -441,8 +441,11 @@ HAZOP is the most widely used hazard analysis technique for chemical plants [4].
 
 # Appendix
 
-![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/Counter-currentTemperature.PNG)
 Figure A.1. Optimized reactor temperature as a function of reactor length using counter current cooling.
+![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/Counter-currentTemperature.PNG)
+
+Figure A.2. Main flowsheet set up of cumene plant in Aspen.
+![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/Aspscr.png)
 
 ***
 
