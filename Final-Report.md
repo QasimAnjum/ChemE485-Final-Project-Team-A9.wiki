@@ -80,6 +80,7 @@ Table 1. below relays the conventions used to represent the equipment:
 |E – heat exchanger|
 |R – reactor|
 |T – distillation tower|
+|V - mixers, flash separator |
 
 ## Stream Tables
 
@@ -213,7 +214,7 @@ The design of the packed bed plug flow reactor was made by taking into considera
 
 **Figure 10.** Thermal fluid and process stream temperature as a function of reactor length.
 
-The reactor configuration such as number of tubes, diameter and length was optimized in Aspen by trial and error. The main deciding factors were to keep the reactor at a constant temperature, obtain the most conversion and keep the reactor volume as low as possible. The most restricting factor was the temperature. Since the reaction is exothermic, it gives off heat, especially closer to the inlet where the reaction is the fastest. Therefore, a reactor with higher tube diameter can not get sufficient cooling near the inlet and its temperature decreases significantly towards the outlet. After trying a wide variety of options, we found the following specifications to be the best fit: <br>
+The reactor configuration such as number of tubes, diameter and length was optimized in Aspen by trial and error. The main deciding factors were to keep the reactor at a constant temperature, obtain the most conversion and keep the reactor volume as low as possible. The most restricting factor was the temperature. An example of restriction is that since the reaction is exothermic, it gives off heat, especially closer to the inlet where the reaction is the fastest. Therefore, a reactor with higher tube diameter can not get sufficient cooling near the inlet and its temperature decreases significantly towards the outlet. After trying a wide variety of options, we found the following specifications to be the best fit: <br>
 
 **Table 5.** Optimum Reactor Specifications
 |Volume (m<sup>3</sup>)|Length of Reactor (m)|Number of Tubes|Diameter of Tube (m)|
@@ -222,11 +223,11 @@ The reactor configuration such as number of tubes, diameter and length was optim
 
 ## Separation Process
 
-The overall separations process occurs directly after the reaction vessel in one flash separator and two distillation columns. Exiting from the reactor are five components, propylene, propane, benzene, DIPB, and cumene. A flash separator (Flashsep) is first needed to evaporate the propylene and propane, which have respective boiling points of -47.6 °C and -42 °C. The separator is 5.2 m tall and 1 m in diameter. <br>
+The overall separations process occurs directly after the reaction vessel in one flash separator (V-103) and two distillation columns (T-101 and T-102). Exiting from the reactor are five components, propylene, propane, benzene, DIPB, and cumene. A flash separator (Flashsep) is first needed to evaporate the propylene and propane, which have respective boiling points of -47.6 °C and -42 °C. The separator is 5.2 m tall and 1 m in diameter. <br>
 
 The main goal of the first distillation tower (T-101) is to separate benzene for recycle. This lowers both the waste and raw material cost. T-101 is carbon steel constructed tower is 26.5 m tall and 1.06 m in diameter, with a total reboiler and total condenser. There are 29 stages with 27 carbon steel sieve trays. <br>
 
-From the bottom of T-101, cumene and DIPB enter a second distillation tower (T-101) in order to purify cumene above 99.5 weight percent. This column is also constructed of carbon steel. The dimensions are 30.5 m in height and 1.22 m in diameter, with 17 stages and 15 carbon steel sieve trays. Since cumene has a lower boiling point compared to DIPB,  it exits out the top of the column.<br>
+From the bottom of T-101, cumene and DIPB enter a second distillation tower (T-102) in order to purify cumene above 99.96 w%. This column is also constructed of carbon steel. The dimensions are 30.5 m in height and 1.22 m in diameter, with 17 stages and 15 carbon steel sieve trays. Since cumene has a lower boiling point compared to DIPB,  it exits out the top of the column.<br>
 
 The separation process was optimized in Aspen. The number of stages were determined by examining the concentration changes on each tray. If a comparatively small amount of concentration change was observed on a tray, it got removed. Then, using a DSTW distillation column, the inlet information and number of stages was inputted and Aspen provided the optimum reflux ratio and distillation to feed ratio.
 
