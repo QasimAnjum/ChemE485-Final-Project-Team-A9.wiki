@@ -99,8 +99,8 @@ The compositions of the streams in Figure 1. are listed below in Table 2. The st
 |Benzene| 0.919         | 68.104|
 |Propylene|1.44| 57.899|
 
-#### Utility Cost 
-|Equipment| Electric Power (kW)| Cooling Water m<sup>3</hr sup>|Medium Thermal Source (Mj/hr)|
+#### Utility Costs 
+|Equipment| Electric Power (kW)| Cooling Water m<sup>3/hr|Medium Thermal Source (Mj/hr)|
 |:---     |:---                |:---                        |:--- |
 |C-101  |363| - | - |
 |P-101 | 36.2| - | - |
@@ -108,6 +108,20 @@ The compositions of the streams in Figure 1. are listed below in Table 2. The st
 |R-101| - | 650| - |
 |Totals| 399.2 | 650 | 922 |
 |Total yearly cost $/yr | 191,718| 31,400 | 99,720 |
+
+#### Equipment Costs 
+|Equipment | Purchased Equipment Cost ($)| Bare Module Costs|
+|C-101| 685,000 | 1,650,000 |
+|E-101| 34,700 | 125,000 |
+|E-102| 15,400 | 50,600 |
+|P-101| 10,900 | 49,600 |
+|R-101| 1,350,000| 5,390,000|
+|T-101| 50,400| 127,000|
+|T-102| 49,600| 157,000|
+|Mixer1| 14,300| 48,000|
+|Mixer2| 19,600| 345,000|
+|Flashsep| 14,200 | 62,400|
+|Total| 2,244,100|8,004,600|
 
 ### Cost of Labor
 
