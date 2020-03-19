@@ -179,23 +179,28 @@ As it can be seen, the plant becomes profitable during the fourth year and event
 Details of the equation are in the appendices. We also utilized theoretical temperature and concentration variations with respect to reactor length equations to help us further optimize our reactor. The other two equations can be found in the appendix as well. Below are the theoretical graphs that were developed. 
 
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/Pressurevsreactlength.png)
+
 **Figure 5.** Theoretical Pressure variation along the length of the reactor
 
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/Temperaturevsreactlength.png)
+
 **Figure 6.** Theoretical Temperature variation along the length of the reactor
 
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/Concentrationvsreactlength.png)
+
 **Figure 7.** Theoretical Concentration variation along the length of the reactor
 
 From this, as well as trial and error with Aspen simulation, we were able to pinpoint optimal conditions. The Ergun equations predicted neglible pressure drop when running our reactor at 40 bar, however through Aspen simulation runs we found that 41 bar, and 380K gave us the optimal yield of cumene production. Below is a graph generated with aspen runs at constant pressures of 39, 40, and 41 bar while varying temperature from 300-400C. 
 
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/Cumenevs.Reactorlength.png)
+
 **Figure 8.** Aspen Cumene production at different pressures and temperatures. 
 
 The optimal yield of cumene was based off of what we could converge in Aspen simulation, as well as general costs to maintain the conditions. We found that running our reactor at a pressure of 41 bar, and temperature of 380K to be the most profitable and achievable. To confirm the performance of our reactor, we generated the concentration variations along the reactor length to see how they compare to what we theorized.
  
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/ReactorComposition.png)
-**Figure 9. ** Aspen Reactor Composition along the length of the reactor.
+
+**Figure 9.** Aspen Reactor Composition along the length of the reactor.
 
 We found really good agreement between our simulation, and theoretical approach. This further confirms the chosen optimal conditions for our reactor. 
 
