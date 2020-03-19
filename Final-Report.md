@@ -258,8 +258,9 @@ Cumene, the primary product of interest in the plant, is also extremely toxic to
 | Part of | Topump concentration is inconsistent | Agitator in mixer broke | Raw material wasting | Proper maintenance |
 
 | Process unit: | P-101 |
-| Intention: | Pumps liquid from Mixer1 to Mixer2 |
 |--------------|--------------|
+| Intention: | Pumps liquid from Mixer1 to Mixer2 |
+
 | Guide Word | Deviation | Cause | Consequence | Action|
 |--------------|--------------|--------------|--------------|--------------|
 | No | Tomix1 is empty | P-101 broke | Mixer1 overflows | Spare pump and level sensor |
