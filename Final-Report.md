@@ -172,9 +172,10 @@ As it can be seen, the plant becomes profitable during the fourth year and event
 # Discussion
 
 ## Theoretical Approach
-  To get a better understanding of what to expect from our reactor, we chose to model the pressure variation with the ergun equation shown below. 
-![]()
+  To get a better understanding of what to expect from our reactor, we chose to model the pressure variation along the length of our reactor with the ergun equation shown below. 
+![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/Ergunequation.png)
 
+Details of the equation are in the appendices. We also utilized theoretical temperature and concentration variations with respect to reactor length equations to help us optimize our reactor. The other two equations can be found in the appendix. Below are the theoretical graphs that were developed. 
 
 ## Reactor Process
 
