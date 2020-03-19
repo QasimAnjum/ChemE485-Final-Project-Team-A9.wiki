@@ -188,7 +188,7 @@ From this, as well as trial and error with Aspen simulation, we were able to pin
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/Cumenevs.Reactorlength.png)
 
 The optimal yield of cumene was based off of what we could converge in Aspen simulation, as well as general costs to maintain the conditions. We found that running our reactor at a pressure of 41 bar, and temperature of 380K to be the most profitable and achievable. To confirm the performance of our reactor, we generated the concentration variations along the reactor length to see how they compare to what we theorized. 
-![]()
+![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/ReactorComposition.png)
 
 ## Reactor Process
 
