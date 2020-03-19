@@ -187,6 +187,9 @@ From this, as well as trial and error with Aspen simulation, we were able to pin
 
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/Cumenevs.Reactorlength.png)
 
+The optimal yield of cumene was based off of what we could converge in Aspen simulation, as well as general costs to maintain the conditions. We found that running our reactor at a pressure of 41 bar, and temperature of 380K to be the most profitable and achievable. To confirm the performance of our reactor, we generated the concentration variations along the reactor length to see how they compare to what we theorized. 
+![]()
+
 ## Reactor Process
 
 The design of the packed bed plug flow reactor was made by taking into consideration important factors such as reaction kinetics, temperature, pressure drop, and coolant fluid. Water was chosen for the coolant fluid due to its ease of availability, efficiency in cooling, and low cost. Concurrent cooling was found to be more effective because the coolest temperature of the cooling water is at the inlet side of the reactor. The reactor needs the most cooling at the inlet side of the reactor because the reaction rate is the highest at the inlet due to high reactant concentration. Therefore, concurrent cooling was found to be the best fit. Countercurrent cooling was also tested and found unfit for the process. Figure 5. shows the temperature of the thermal fluid (cooling water) and process stream as a function of reactor length using concurrent cooling.
