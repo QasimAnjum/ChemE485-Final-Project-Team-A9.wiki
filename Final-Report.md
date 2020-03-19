@@ -102,7 +102,7 @@ The compositions of the streams in Figure 1 are listed below in Table 2. Accordi
 
 #### Utility Costs 
 **Table 4.** Shows the utilities used by the cumene plant and their cost. 
-|Equipment| Electric Power (kW)| Cooling Water m<sup>3 /hr|Medium Thermal Source (Mj/hr)|
+|Equipment| Electric Power (kW)| Cooling Water m<sup>3/hr|Medium Thermal Source (Mj/hr)|
 |:---     |:---                |:---                        |:--- |
 |C-101  |363| - | - |
 |P-101 | 36.2| - | - |
@@ -286,36 +286,36 @@ HAZOP is the most widely used hazard analysis technique for chemical plants [4].
 **Table 11.** HAZOP analysis for C-101.
 | Process unit: | C-101 |
 |--------------|--------------|
-| Intention: | Increases the pressure of propylene feed |
+| Intention: | Increases the pressure of propylene feed (4) |
 
 | Guide Word | Deviation | Cause | Consequence | Action|
 |--------------|--------------|--------------|--------------|--------------|
-| No | Propylene feed is empty | Valve fully closed | Raw material waste increases | Flow alarm and control |
+| No | Propylene feed (4) is empty | Valve fully closed | Raw material waste increases | Flow alarm and control |
 | No | Propylene leaves C-101 at 1 bar | C-101 is out of service | Reactor feed is benzene rich | Spare compressor |
 | More | Propylene leaves at 45 bar | Operator set C-101 to the wrong pressure | Higher pressure in reactor | Printed information sheet for operators |
 | More | Propylene feed is double than expected | Valve is fully open | Raw material waste increases | Flow alarm and control |
 | Less | Propylene pressure leaving C-101 is 35 bar | Compressor is not sufficient for flow rate | Reaction conversion lowers | Install proper compressor |
 | Less | Lower mass flowrate out than in | Compressor is partially blocked | Dangerous propylene accumulation in compressor | Proper maintenance |
 | As well as | Impurities present in C-101 | Feed is contaminated | Possible dangerous reactions and corrosion | Purchase raw material from reliable source |
-| Part of | Propylene feed mass flow rate lower | Propylene reservoir emptying | Possible temporary shutdown | Reservoir low pressure alarm |
+| Part of | Propylene feed mass flow rate lower | Propylene reservoir emptying | Possible temporary shutdown | Reservoir pressure alarm |
 | Reverse | Pressure lowers in compressor | Compressor set to 0.41 bar | Raw material waste increases | Pressure alarm |
 
 
 **Table 12.** HAZOP analysis for V-102.
-| Process unit: | Mixer2 |
+| Process unit: | V-102 |
 |--------------|--------------|
 | Intention: | Mixes benzene with propylene |
 
 | Guide Word | Deviation | Cause | Consequence | Action|
 |--------------|--------------|--------------|--------------|--------------|
-| No | Tomix2 stream is empty | Propylene feed valve is completely closed | Raw material waste increases | Valve control and alarm |
-| No | Tomix1 stream is empty | P-101 broke | Raw material waste increasing | Proper maintenance, spare pump |
-| More | More fluid leaving than expected | Mixer2 leakage | Chemical release into environment | Proper maintenance |
+| No | Stream 5 is empty | Propylene feed valve is completely closed | Raw material waste increases | Valve control and alarm |
+| No | Stream 3 is empty | P-101 broke | Raw material waste increasing | Proper maintenance, spare pump |
+| More | More fluid leaving than expected | V-102 leakage | Chemical release into environment | Proper maintenance |
 | More | Significant amount of vapor present | C-101 broke | Raw material waste increases | Spare compressor |
-| Less | Fluid leaving is less than fluid entering | Partial pipe blockage in Hxin due to buildup on wall | Mixer2 overflows | Periodical shut off and inspection |
-| Less | Outflow concentration is not consistent | Agitator in Mixer2 broke | Raw material waste increases | Concentration alarm |
-| As well as | Water present in Hxin | Rain water leakage into Mixer2 | Corrosion, two liquid phases in plant | Proper maintenance |
-| Part of | Liquid level increases | Hxin partially blocked by agitator piece that fell off | Chemical release to environment | Level alarm and control |
+| Less | Fluid leaving is less than fluid entering | Partial pipe blockage in stream 6 due to buildup on wall | V-102 overflows | Periodical shut off and inspection |
+| Less | Outflow concentration is not consistent | Agitator in V-102 broke | Raw material waste increases | Concentration alarm |
+| As well as | Water present in stream 6 | Rain water leakage into V-102 | Corrosion, two liquid phases in plant | Proper maintenance |
+| Part of | Liquid level increases | Stream 6 partially blocked by agitator piece that fell off | Chemical release to environment | Level alarm and control |
 
 
 **Table 13.** HAZOP analysis for E-101.
@@ -325,16 +325,16 @@ HAZOP is the most widely used hazard analysis technique for chemical plants [4].
 
 | Guide Word | Deviation | Cause | Consequence | Action|
 |--------------|--------------|--------------|--------------|--------------|
-| No | No flow in Hxin | Pipe blockage| mixer overfills, possible overflow | set-point alarm and inlet shut-off|
+| No | No flow in stream 6 | Pipe blockage| mixer overfills, possible overflow | set-point alarm and inlet shut-off|
 | No | No heat transfer | E-102 stopped functioning | Exothermic reaction stopped | Alarm on temperature change in reactor |
-| Less of | Less flow in Reactout | Benzene feed pipe leakage |	Benzene release to environment | Proper maintenance |
-| Less of | Less pressure in Hxin | C-101 broke |Reaction slows down | Maintain spare compressor |
-| More of | More Hxin flow | Benzene is accumulating in the recycle | Mixer overflow and hazardous material release to environment | Flowmeter with alarm in Recycben |
-| More of | Increase in the temperature of Reactout | Reactor is overheating | Dangerous work conditions | High temperature alarm on reactor and input self-shut off |
-| As well as | More total mass in Heat2 than Hxin | Leakage inside E-101 | Less pure product | Proper maintenance|
-| As well as | solid particles in Heat2 | Corrosion of E-101 | Partial blockage of valve, impure products | Periodic shut off for maintenance and inspection |
-| Part of | Reactants heat up to only 350℃ | Area is insufficient due to build-up on surface | Utility cost increases | Revise heat exchanger material |
-| Reverse | Decrease in temperature of reactants | No reaction in reactor | No product is being made | Temperature alarm on reactor feed |
+| Less of | Less flow in stream 9 | Benzene feed pipe leakage |	Benzene release to environment | Proper maintenance |
+| Less of | Less pressure in stream 6 | C-101 broke |Reaction slows down | Maintain spare compressor |
+| More of | More stream 6 flow | Benzene is accumulating in the recycle | V-101 and V-102 overflow and hazardous material release to environment | Flowmeter with alarm in stream 16 |
+| More of | Increase in the temperature of stream 9 | Reactor is overheating | Dangerous work conditions | High temperature alarm on R-101 and input self-shut off |
+| As well as | More total mass in stream 7 than in stream 6 | Leakage inside E-101 | Less pure product | Proper maintenance |
+| As well as | solid particles in stream 7 | Corrosion of E-101 | Partial blockage of valve, impure products | Periodical shut off for maintenance and inspection |
+| Part of | Reactants heat up to only 350℃ | E-101 area is insufficient due to build-up on surface | Utility cost increases | Revise heat exchanger material |
+| Reverse | Decrease in temperature of reactants | Thermal fluid temperature drop | No product is being made | Temperature alarm on reactor feed |
 
 
 **Table 14.** HAZOP analysis for E-102.
