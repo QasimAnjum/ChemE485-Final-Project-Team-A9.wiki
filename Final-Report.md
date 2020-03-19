@@ -401,13 +401,13 @@ HAZOP is the most widely used hazard analysis technique for chemical plants [4].
 
 | Guide Word | Deviation | Cause | Consequence | Action|
 |--------------|--------------|--------------|--------------|--------------|
-| No | Cumene and DIPB streams are empty | Dist2fed stream is blocked | all products leave through waste streams, dangerous pressure | Pressure alarm and self-shut off |
+| No | Cumene and DIPB streams are empty | Stream 17 is blocked | all products leave through waste streams, dangerous pressure | Pressure alarm and self-shut off |
 | No | Short term no separation then partial separation | Some of the trays broke in the column | Product purity decreases | Proper maintenance |
 |Less | Lower purity of Cumene stream | Boil up heat exchanger over heating | Products don’t meet specification | Temperature alarm in T-102 |
 | Less | Lower temperature in T-102 | Boil up heat exchanger broke | Cumene leaving in DIPB stream | Temperature alarm in distillation column |
-| More | Increased Dist2fed flow | Valve is fully open | More waste, less product purity | Valve flow control and alarm |
+| More | Increased stream 17 flow | Valve is fully open | More waste, less product purity | Valve flow control and alarm |
 | As well as | Cumene stream contaminated with water | Cooling water is leaking into the reactor | Product specifications are not met |Proper maintenance |
-| Part of | Cumene stream is contaminated with oil | Oil leaking from pump | Product specifications are not met | Proper maintenance |
+| Part of | Cumene stream is contaminated with oil | Oil leaking from T-102 pump | Product specifications are not met | Proper maintenance |
 
 ***
 
