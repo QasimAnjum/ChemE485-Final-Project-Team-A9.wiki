@@ -101,7 +101,7 @@ The compositions of the streams in Figure 1 are listed below in Table 2. Accordi
 |Propylene|1.44| 57.899|
 
 #### Utility Costs 
-** Table 4.** Shows the utilities used by the cumene plant and their cost. 
+**Table 4.** Shows the utilities used by the cumene plant and their cost. 
 |Equipment| Electric Power (kW)| Cooling Water m<sup>3 /hr|Medium Thermal Source (Mj/hr)|
 |:---     |:---                |:---                        |:--- |
 |C-101  |363| - | - |
@@ -112,7 +112,7 @@ The compositions of the streams in Figure 1 are listed below in Table 2. Accordi
 |Total yearly cost $/yr | 191,718| 31,400 | 99,720 |
 
 #### Equipment Costs 
-** Table 5.** Shows the equipment costs of the cumene plant.
+**Table 5.** Shows the equipment costs of the cumene plant.
 |Equipment | Purchased Equipment Cost ($)| Bare Module Costs|
 |:---      |:---                         |:---              |
 |C-101| 685,000 | 1,650,000 |
@@ -250,37 +250,37 @@ HAZOP is the most widely used hazard analysis technique for chemical plants [4].
 
 
 **Table 9.** HAZOP analysis for V-101.
-| Process unit: | Mixer1 |
+| Process unit: | V-101 |
 |--------------|--------------|
 | Intention: | Mixes the benzene feed and the recycle (mainly benzene) |
 
 | Guide Word | Deviation | Cause | Consequence | Action|
 |--------------|--------------|--------------|--------------|--------------|
-| No | Benzene feed flow is zero | Benzene valve is fully closed | No mixing takes place | Flow alarm on benzene feed stream |
-| No | Recycle stream flow is zero | T-101 not working | Product impurity | Proper maintenance |
-| Less | Flow leaving the pump is less than total inflow | Partial blockage in Topump | Mixer1 overflow, release of chemicals to environment |Level alarm and control |
-| Less | Concentration of Topump is low in benzene | Feed valve is almost closed | Reaction slows down | Level alarm and control in Mixer1 |
-| More | Liquid level in Mixer1 increases | Benzene feed valve is fully open | Reaction conversion decreases, raw material is wasted | Level control and alarm |
-| As well as | Liquid level decreases | Mixer1 leaks on the bottom | Release of chemicals to environment | Proper maintenance |
-| Part of | Topump concentration is inconsistent | Agitator in mixer broke | Raw material wasting | Proper maintenance |
+| No | Benzene feed flow (1) is zero | Benzene valve is fully closed | No mixing takes place | Flow alarm on benzene feed stream |
+| No | Recycle stream (16) flow is zero | T-101 not working | Product impurity | Proper maintenance |
+| Less | Flow leaving the pump is less than total inflow | Partial blockage in stream 2 | V-101 overflow, release of chemicals to environment |Level alarm and control |
+| Less | Concentration of stream 2 is low in benzene | Feed valve is almost closed | Reaction slows down | Level alarm and control in V-101 |
+| More | Liquid level in V-101 increases | Benzene feed valve is fully open | Reaction conversion decreases, raw material is wasted | Level control and alarm |
+| As well as | Liquid level decreases | V-101 leaks on the bottom | Release of chemicals to environment | Proper maintenance |
+| Part of | Stream 2 concentration is inconsistent | Agitator in V-101 broke | Raw material wasting | Proper maintenance |
 
 
 **Table 10.** HAZOP analysis for P-101.
 | Process unit: | P-101 |
 |--------------|--------------|
-| Intention: | Pumps liquid from Mixer1 to Mixer2 |
+| Intention: | Pumps liquid from V-101 to V-102 |
 
 | Guide Word | Deviation | Cause | Consequence | Action|
 |--------------|--------------|--------------|--------------|--------------|
-| No | Tomix1 is empty | P-101 broke | Mixer1 overflows | Spare pump and level sensor |
-| No | Topump is empty | Pipe blockage | Mixer overflows | Liquid level control and proper maintenance |
+| No | Stream 3 is empty | P-101 broke | V-101 overflows | Spare pump and level sensor |
+| No | Stream 2 is empty | Pipe blockage | V-101 overflows | Liquid level control and proper maintenance |
 | More | Energy usage of P-101 is unexpectedly high | Pump type unfit for work | Energy is wasted | Install a more fit pump type |
 | More | P-101 is louder than normal | Piece of pump broke off and rattling inside| Loud work environment | Proper maintenance |
-| Less | P-101 is running on lowest setting | Pump is too powerful | Waste of energy due to inefficient setting | Install smaller pipe |
-| As well as | Tomix1 stream is contaminated with oil | P-101 is leaking oil | Product impurity | Periodical shut off and inspection |
-| As well as | Tomix1 is contaminated with solid particles | Pieces of P-101 are falling off | Partial pipe blockage/damage | Proper maintenance |
-| Part of | P-101 leaking process stream to environment | Pump wall damaged | Chemical release to environment | Proper maintenance, back up pump |
-| Reverse | Fluid flowing from Tomix1 to Topump | Tomix1 total blockage | Pressure build up | Periodical inspection and level alarm |
+| Less | P-101 is running on lowest setting | Pump is too powerful | Waste of energy due to inefficient (lowest) setting | Install smaller pipe |
+| As well as | Stream 3 is contaminated with oil | P-101 is leaking oil | Product impurity | Periodical shut off and inspection |
+| As well as | Stream 3 is contaminated with solid particles | Pieces of P-101 are falling off | Partial pipe blockage/damage | Proper maintenance |
+| Part of | P-101 leaking chemicals to environment | Pump wall damaged | Chemical release to environment | Proper maintenance, spare pump |
+| Reverse | Fluid flowing from P-101 to stream 2 | Stream 3 is fully blocked | Pressure build up | Periodical inspection and level alarm |
 
 
 **Table 11.** HAZOP analysis for C-101.
