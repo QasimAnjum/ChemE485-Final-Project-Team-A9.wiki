@@ -92,6 +92,9 @@ The compositions of the streams in Figure 1. are listed below in Table 2. The st
 
 ### Manufacturing Cost Summary
 
+|            Manufacturing Costs            |
+|-------------------------------------------|
+
 ### Cost of Labor
 
 The cost of operating labor per year was determined based on data obtained and presented in Turton’s Analysis, Synthesis, and Design of Chemical Processes [4]. According to this text, the number of operators per shift, N<sub>OL</sub> can be calculated using the following equation: <br>
@@ -139,7 +142,7 @@ As it can be seen, the plant becomes profitable during the fourth year and event
 
 # Discussion
 
-##Theoretical Approach
+## Theoretical Approach
 
 ## Reactor Process
 
