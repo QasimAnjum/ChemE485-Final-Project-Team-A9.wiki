@@ -344,15 +344,15 @@ HAZOP is the most widely used hazard analysis technique for chemical plants [4].
 
 | Guide Word | Deviation | Cause | Consequence | Action|
 |--------------|--------------|--------------|--------------|--------------|
-| No | No flow in Reactin | E-102 is blocked | Pressure build up | Pressure alarm and self shutdown in E-102|
-| No | No temperature change of Heat2 | Cooling water pipe blockage | Less reaction | Proper maintenance | 
+| No | No flow in stream 8 | E-102 is blocked | Pressure build up | Pressure alarm and self shutdown in E-102|
+| No | No temperature change of stream 7 | Cooling water pipe blockage | Less reaction | Proper maintenance | 
 | Less | Less heat transfer | Buildup on surface of E-102 | Less reaction, lower product purity | Consider changing heat exchanger material or schedule more frequent maintenance |
 | Less | Less thermal fluid | build-up on wall of the thermal fluid pipe | Insufficient reactor inlet temperature | Flowmeter with alarm on thermal fluid flow |
-| More of | Higher temperature of stream Heat2 | Reactor temperature increases | Fire in reactor | Emergency self-shut off |
-| More of | Higher flow rate in Heat2 | Feed valve broken | Wasting reactants | Control valve sensor alarm |
-|As well as | Thermal fluid present in Reactin | Leakage of thermal fluid | Possibly dangerous reactions, contaminated products | Proper maintenance |
+| More of | Higher temperature of stream 7 | Reactor temperature increases | Fire in reactor | Emergency self-shut off |
+| More of | Higher flow rate in stream 7 | Feed valve broken | Wasting reactants | Control valve sensor alarm |
+|As well as | Thermal fluid present in stream 8 | Leakage of thermal fluid | Possibly dangerous reactions, contaminated products | Proper maintenance |
 | As well as | Solid particles present in process stream | Impure feed | Blocking of reactor tubes | Raw material quality inspection |
-| Part of | Reactants heated up to 375℃ | Amount or temperature of thermal fluid is insufficient | Less reaction | Thermal fluid flow and temperature alarm |
+| Part of | Reactants heated up to 375℃ | Amount of thermal fluid is insufficient | Less reaction | Thermal fluid flow and temperature alarm |
 | Reverse | Reactants leave at lower temperature | Cooling valve is on | Less reaction | Thermal fluid temperature alarm |
 
 
@@ -363,34 +363,34 @@ HAZOP is the most widely used hazard analysis technique for chemical plants [4].
 
 | Guide Word | Deviation | Cause | Consequence | Action|
 |--------------|--------------|--------------|--------------|--------------|
-| No | No propylene in Reactin | C-101 out of service | No reaction | Maintain spare compressor |
-| No | Temperature of Reactin is low | E-102 is broken | No reaction | Temperature alarm on reactor |
+| No | No propylene in stream 8 | C-101 out of service | No reaction | Maintain spare compressor |
+| No | Temperature of stream 8 is low | E-102 is broken | No reaction | Temperature alarm on reactor |
 | Less | Temperature of cooling water is low | Cooling water contamination with cold fluid | Colder reactor, less reaction | Proper maintenance |
-| Less | Process stream flow rate is low | Partial pipe blockage in Reactin | Pressure build up in Reactin | Pressure alarm and self-shut off in reactor |
-| More | Pressure increase in reactor | Building collapsed onto Reactout | Dangerous pressure in reactor | Proper building maintenance |
+| Less | Process stream flow rate is low | Partial pipe blockage in stream 8 | Pressure build up in stream 8 | Pressure alarm and self-shut off in reactor (low pressure) |
+| More | Pressure increase in reactor | Building collapsed onto stream 9 | Dangerous pressure in reactor | Proper building maintenance |
 | More | Higher than allowed reactor temperature | Cooling water valve broke | Reactor overheats | Temperature alarm and self-shut off in reactor |
 | As well as | Process stream leaks through reactor wall | Damage on reactor wall | Release of chemicals into environment | Proper maintenance |
 | As well as | Third unwanted reaction occurs | Unknown feed impurity reacts | Impure products, impurity accumulation | Feed purity control |
 | Part of | Cooler than designed cooling water | Wrong operator input | Less reaction | Create information sheet for operators |
-| Reverse | Process stream flows from the reactor to Reactin | Partial blockage in reactor | Pressure build up | Proper maintenance |
+| Reverse | Process stream flows from the reactor to stream 8 | Partial blockage in reactor | Pressure build up | Proper maintenance |
 
 
 **Table 16.** HAZOP analysis for V-103.
-| Process unit: | Flashsep |
+| Process unit: | V-103 |
 |--------------|--------------|
 | Intention: | Separates vapor phase components (at 1.75 bar) from liquid phase components|
 
 | Guide Word | Deviation | Cause | Consequence | Action|
 |--------------|--------------|--------------|--------------|--------------|
-| No | All components exit through Dist1fed |Propylene feed valve is closed | only liquid phase components in Flash separator | Composition alarm Hxin |
+| No | All components exit through stream 15 |Propylene feed valve is closed | only liquid phase components in Flash separator | Composition alarm on stream 6 |
 | No | All components exit through Waste stream | Reactor overheated | Dangerous operating conditions, no separation | Reactor temperature alarm and self-shut off |
-| Less | Low pressure in flash separator | Valve control inaccurate | More of valuable product leaves through Waste stream |Pressure alarm in Valveout stream |
-| Less | Lower flow rate in Waste stream | Partially blocked vapor stream | Less separation, dangerous (unexpected) pressure | pressure sensor and alarm on flash separator |
+| Less | Low pressure in V-103 | Valve control inaccurate | More of valuable product leaves through Waste stream |Pressure alarm in stream 13 |
+| Less | Lower flow rate in Waste stream | Partially blocked vapor stream | Less separation, dangerous (unexpected) pressure | pressure sensor and alarm on V-103 |
 | More | More of the less volatile components leave in vapor stream | High feed flow rate | Less conversion, more waste | Feed valve control system |
-|More | Higher liquid level in flash separator | Dist1fed  is partially blocked | Liquid leaving through Waste stream | Level control system |
-| As well as | Water present in Dist1fed | Cooling water leaking into reactor | Possible corrosion, less pure products | Proper maintenance  |
-|Part of | Low liquid level | Blockage in Valveout stream |  Less liquid exiting through Dist1fed | Liquid level control |
-| Reverse | Only vapor in Flash separator| Valve is barely open | Liquid components are evaporated and exit through Waste | Pressure sensor and alarm on Valveout |
+|More | Higher liquid level in V-103 | stream 15 is partially blocked | Liquid leaving through Waste stream | Level control system |
+| As well as | Water present in stream 15 | Cooling water leaking into reactor | Possible corrosion, less pure products | Proper maintenance  |
+|Part of | Low liquid level | Blockage in stream 13 |  Less liquid exiting through stream 15 | Liquid level control |
+| Reverse | Only vapor in V-103 | Valve is barely open | Liquid components are evaporated and exit through Waste | Pressure sensor and alarm on stream 13 |
 
 
 **Table 17.** HAZOP analysis for T-101.
