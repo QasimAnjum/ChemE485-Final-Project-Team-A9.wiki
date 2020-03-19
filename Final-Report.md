@@ -119,9 +119,9 @@ The compositions of the streams in Figure 1. are listed below in Table 2. The st
 |R-101| 1,350,000| 5,390,000|
 |T-101| 50,400| 127,000|
 |T-102| 49,600| 157,000|
-|Mixer1| 14,300| 48,000|
-|Mixer2| 19,600| 345,000|
-|Flashsep| 14,200 | 62,400|
+|V-101| 14,300| 48,000|
+|V-102| 19,600| 345,000|
+|V-103| 14,200 | 62,400|
 |Total| 2,244,100|8,004,600|
 
 ### Cost of Labor
