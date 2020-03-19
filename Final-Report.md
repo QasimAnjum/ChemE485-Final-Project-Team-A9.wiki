@@ -172,7 +172,8 @@ As it can be seen, the plant becomes profitable during the fourth year and event
 # Discussion
 
 ## Theoretical Approach
-  To get a better understanding of what to expect from our reactor, we chose to model the pressure variation along the length of our reactor with the Ergun equation shown below. 
+ 
+To get a better understanding of what to expect from our reactor, we chose to model the pressure variation along the length of our reactor with the Ergun equation shown below. 
 
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/Ergunequation.png)
 
@@ -206,10 +207,11 @@ We found really good agreement between our simulation, and theoretical approach.
 
 ## Reactor Process
 
-The design of the packed bed plug flow reactor was made by taking into consideration important factors such as reaction kinetics, temperature, pressure drop, and coolant fluid. Water was chosen for the coolant fluid due to its ease of availability, efficiency in cooling, and low cost. Concurrent cooling was found to be more effective because the coolest temperature of the cooling water is at the inlet side of the reactor. The reactor needs the most cooling at the inlet side of the reactor because the reaction rate is the highest at the inlet due to high reactant concentration. Therefore, concurrent cooling was found to be the best fit. Countercurrent cooling was also tested and found unfit for the process. Figure 5. shows the temperature of the thermal fluid (cooling water) and process stream as a function of reactor length using concurrent cooling.
+The design of the packed bed plug flow reactor was made by taking into consideration important factors such as reaction kinetics, temperature, pressure drop, and coolant fluid. Water was chosen for the coolant fluid due to its ease of availability, efficiency in cooling, and low cost. Concurrent cooling was found to be more effective because the coolest temperature of the cooling water is at the inlet side of the reactor. The reactor needs the most cooling at the inlet side of the reactor because the reaction rate is the highest at the inlet due to high reactant concentration. Therefore, concurrent cooling was found to be the best fit. Countercurrent cooling was also tested and found unfit for the process. Figure 10. shows the temperature of the thermal fluid (cooling water) and process stream as a function of reactor length using concurrent cooling.
 
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/ReactTemp.PNG)
-**Figure 5.** Thermal fluid and process stream temperature as a function of reactor length.
+
+**Figure 10.** Thermal fluid and process stream temperature as a function of reactor length.
 
 The reactor configuration such as number of tubes, diameter and length was optimized in Aspen by trial and error. The main deciding factors were to keep the reactor at a constant temperature, obtain the most conversion and keep the reactor volume as low as possible. The most restricting factor was the temperature. Since the reaction is exothermic, it gives off heat, especially closer to the inlet where the reaction is the fastest. Therefore, a reactor with higher tube diameter can not get sufficient cooling near the inlet and its temperature decreases significantly towards the outlet. After trying a wide variety of options, we found the following specifications to be the best fit: <br>
 
