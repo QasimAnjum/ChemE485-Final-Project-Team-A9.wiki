@@ -99,6 +99,16 @@ The compositions of the streams in Figure 1. are listed below in Table 2. The st
 |Benzene| 0.919         | 68.104|
 |Propylene|1.44| 57.899|
 
+#### Utility Cost 
+|Equipment| Electric Power (kW)| Cooling Water m<sup>3</hr sup>|Medium Thermal Source (Mj/hr)|
+|:---     |:---                |:---                        |:--- |
+|C-101  |363| - | - |
+|P-101 | 36.2| - | - |
+|E-102| - | - | 922 | 
+|R-101| - | 650| - |
+|Totals| 399.2 | 650 | 922 |
+|Total yearly cost $/yr | 191,718| 31,400 | 99,720 |
+
 ### Cost of Labor
 
 The cost of operating labor per year was determined based on data obtained and presented in Turton’s Analysis, Synthesis, and Design of Chemical Processes [4]. According to this text, the number of operators per shift, N<sub>OL</sub> can be calculated using the following equation: <br>
