@@ -241,7 +241,9 @@ Cumene, the primary product of interest in the plant, is also extremely toxic to
 
 ***
 
-## HAZOP 
+## HAZOP process hazards analysis
+
+HAZOP is the most widely used hazard analysis technique for chemical plants [4]. It is recommended to conduct during the design phase to ensure the plant safety and minimize the chance for early malfunction and shutdown. During the cumene plant HAZOP analysis, it was found to be necessary to install at minimum: flow alarms on all streams, temperature and pressure alarm on all streams and reactor, emergency self-shut off on reactor, level controls in mixers, spare pump and compressor, valve control and alarm. Furthermore, a periodical shutdown and inspection of the plant is recommended as part of proper maintenance. 
 
 | Process unit: | Mixer1 |
 |--------------|--------------|
@@ -256,6 +258,7 @@ Cumene, the primary product of interest in the plant, is also extremely toxic to
 | More | Liquid level in Mixer1 increases | Benzene feed valve is fully open | Reaction conversion decreases, raw material is wasted | Level control and alarm |
 | As well as | Liquid level decreases | Mixer1 leaks on the bottom | Release of chemicals to environment | Proper maintenance |
 | Part of | Topump concentration is inconsistent | Agitator in mixer broke | Raw material wasting | Proper maintenance |
+
 
 | Process unit: | P-101 |
 |--------------|--------------|
@@ -273,6 +276,24 @@ Cumene, the primary product of interest in the plant, is also extremely toxic to
 | Part of | P-101 leaking process stream to environment | Pump wall damaged | Chemical release to environment | Proper maintenance, back up pump |
 | Reverse | Fluid flowing from Tomix1 to Topump | Tomix1 total blockage | Pressure build up | Periodical inspection and level alarm |
 
+
+| Process unit: | C-101 |
+|--------------|--------------|
+| Intention: | Increases the pressure of propylene feed |
+
+| Guide Word | Deviation | Cause | Consequence | Action|
+|--------------|--------------|--------------|--------------|--------------|
+| No | Propylene feed is empty | Valve fully closed | Raw material waste increases | Flow alarm and control |
+| No | Propylene leaves C-101 at 1 bar | C-101 is out of service | Reactor feed is benzene rich | Spare compressor |
+| More | Propylene leaves at 45 bar | Operator set C-101 to the wrong pressure | Higher pressure in reactor | Printed information sheet for operators |
+| More | Propylene feed is double than expected | Valve is fully open | Raw material waste increases | Flow alarm and control |
+| Less | Propylene pressure leaving C-101 is 35 bar | Compressor is not sufficient for flow rate | Reaction conversion lowers | Install proper compressor |
+| Less | Lower mass flowrate out than in | Compressor is partially blocked | Dangerous propylene accumulation in compressor | Proper maintenance |
+| As well as | Impurities present in C-101 | Feed is contaminated | Possible dangerous reactions and corrosion | Purchase raw material from reliable source |
+| Part of | Propylene feed mass flow rate lower | Propylene reservoir emptying | Possible temporary shutdown | Reservoir low pressure alarm |
+| Reverse | Pressure lowers in compressor | Compressor set to 0.41 bar | Raw material waste increases | Pressure alarm |
+
+
 | Process unit: | Mixer2 |
 |--------------|--------------|
 | Intention: | Mixes benzene with propylene |
@@ -287,6 +308,7 @@ Cumene, the primary product of interest in the plant, is also extremely toxic to
 | Less | Outflow concentration is not consistent | Agitator in Mixer2 broke | Raw material waste increases | Concentration alarm |
 | As well as | Water present in Hxin | Rain water leakage into Mixer2 | Corrosion, two liquid phases in plant | Proper maintenance |
 | Part of | Liquid level increases | Hxin partially blocked by agitator piece that fell off | Chemical release to environment | Level alarm and control |
+
 
 | Process unit: | E-101 |
 |--------------|--------------|
@@ -323,6 +345,7 @@ Cumene, the primary product of interest in the plant, is also extremely toxic to
 | Part of | Reactants heated up to 375℃ | Amount or temperature of thermal fluid is insufficient | Less reaction | Thermal fluid flow and temperature alarm |
 | Reverse | Reactants leave at lower temperature | Cooling valve is on | Less reaction | Thermal fluid temperature alarm |
 
+
 | Process unit: | R-101 |
 |--------------|--------------|
 | Intention: | Turns the reactants into products using a catalyst |
@@ -339,6 +362,7 @@ Cumene, the primary product of interest in the plant, is also extremely toxic to
 | As well as | Third unwanted reaction occurs | Unknown feed impurity reacts | Impure products, impurity accumulation | Feed purity control |
 | Part of | Cooler than designed cooling water | Wrong operator input | Less reaction | Create information sheet for operators |
 | Reverse | Process stream flows from the reactor to Reactin | Partial blockage in reactor | Pressure build up | Proper maintenance |
+
 
 | Process unit: | Flashsep |
 |--------------|--------------|
@@ -370,6 +394,7 @@ Cumene, the primary product of interest in the plant, is also extremely toxic to
 | As well as | Solid particle exiting in Dist2fed | A piece of pump broke off | Partial blockage of Dist2fed | Flowmeters to detect accumulation |
 | Part of | Compositions of Recycben and Dist2fed are less pure | Trays are weeping | Lower product purity | Pressure control system in T-101 |
 
+
 | Process unit: | T-102 |
 |--------------|--------------|
 | Intention: | Separates cumene and DIPB|
@@ -378,12 +403,11 @@ Cumene, the primary product of interest in the plant, is also extremely toxic to
 |--------------|--------------|--------------|--------------|--------------|
 | No | Cumene and DIPB streams are empty | Dist2fed stream is blocked | all products leave through waste streams, dangerous pressure | Pressure alarm and self-shut off |
 | No | Short term no separation then partial separation | Some of the trays broke in the column | Product purity decreases | Proper maintenance |
-|Less | Lower purity of Cumene stream | Boil up heat exchanger over heating | Products don’t meet specification |
+|Less | Lower purity of Cumene stream | Boil up heat exchanger over heating | Products don’t meet specification | Temperature alarm in T-102 |
 | Less | Lower temperature in T-102 | Boil up heat exchanger broke | Cumene leaving in DIPB stream | Temperature alarm in distillation column |
 | More | Increased Dist2fed flow | Valve is fully open | More waste, less product purity | Valve flow control and alarm |
 | As well as | Cumene stream contaminated with water | Cooling water is leaking into the reactor | Product specifications are not met |Proper maintenance |
 | Part of | Cumene stream is contaminated with oil | Oil leaking from pump | Product specifications are not met | Proper maintenance |
-
 
 ***
 
