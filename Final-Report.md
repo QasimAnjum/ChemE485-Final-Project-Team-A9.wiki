@@ -101,7 +101,6 @@ The cost of operating labor per year was determined based on data obtained and p
 where P is the number of particulate processing steps and N<sub>NP</sub> is the number of non-particulate processing steps. For this analysis, P was assumed equal to zero and the N<sub>NP</sub> was determined from Table 3. Note that pumps are not included in the total N<sub>NP</sub> calculation. 
 
 **Table 3.** Number of Equipment & Particulate Processing Steps.
-
 |Equipment Type|Number of Equipment|N<sub>NP</sub>|
 |--------------|-------------------|--------------|
 |Compressors|1|1|
@@ -191,7 +190,7 @@ Cumene, the primary product of interest in the plant, is also extremely toxic to
 ***
 
 # Appendix
-
+## HAZOP
 | Process unit: | E-101 |
 |--------------|--------------|
 | Intention: | Heats reactants up to 360℃ (reactor feed preparation) |
