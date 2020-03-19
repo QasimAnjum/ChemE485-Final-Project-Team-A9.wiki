@@ -71,6 +71,7 @@ The design structure of the cumene production plant was modeled using Aspen Plus
 **Figure 1.** A comprehensive process flow diagram of the proposed plant created for optimizing cumene production. All major pieces of equipment and process streams are included. 
 
 Table 1. below relays the conventions used to represent the equipment:
+
 **Table 1.** Equipment Convention
 |Equipment Convention|
 |--------------------|
