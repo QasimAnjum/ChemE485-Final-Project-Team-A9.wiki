@@ -179,6 +179,8 @@ Details of the equation are in the appendices. We also utilized theoretical temp
 
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/Pressurevsreactlength.png)
 
+![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/Temperaturevsreactlength.png)
+
 ![]()
 
 ## Reactor Process
