@@ -427,6 +427,12 @@ HAZOP is the most widely used hazard analysis technique for chemical plants [4].
 ***
 
 # Conclusion
+The proposed processing design plant converts benzene and propylene into cumene using a catalyst packed-bed reactor. The cumene is then further refined and separated from other components via one flash separator and two distillation columns. The plant generates over 100,000 metric tons annually. Taking into account the cost of land and equipment, the fixed capital investment was $11.6 million, paid out during the first year of the plant’s life. <br>
+
+An economic analysis using the 5-year MACRS method was performed to calculate depreciation at an interest rate of 15%, resulting in the Discounted Discrete CFD. From this, after tax profits were determined, with a tax rate of 23%. Selling cumene at a rate of $1.02/kg, which is less than the current rate of $1.125/kg, net profit begins at year 4. The net cumulative after tax profits were predicted to be over $9.5 million during the 10-year life span of the plant. <br>
+
+Based on the large output of product, high profit margins, and short payback period of 3 years determined from this report, it is recommended that construction of the plant move forward. The demand for cumene will continue to soar during the plant’s life of 10 years, and any investment made into the plant is financially advantageous. <br>
+
 
 ***
 
