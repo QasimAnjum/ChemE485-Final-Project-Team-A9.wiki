@@ -185,7 +185,7 @@ Details of the equation are in the appendices. We also utilized theoretical temp
 
 From this, as well as trial and error with Aspen simulation, we were able to pinpoint optimal conditions. The Ergun equations predicted neglible pressure drop when running our reactor at 40 bar, however through Aspen simulation runs we found that 41 bar, and 380K gave us the optimal yield of cumene production. Below is a graph generated with aspen runs at constant pressures of 39, 40, and 41 bar while varying temperature from 300-400C. 
 
-![]()
+![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/Cumenevs.Reactorlength.png)
 
 ## Reactor Process
 
