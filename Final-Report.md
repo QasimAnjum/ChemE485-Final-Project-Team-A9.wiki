@@ -92,10 +92,11 @@ The compositions of the streams in Figure 1. are listed below in Table 2. The st
 
 ### Manufacturing Cost Summary
 
-|            Raw Materials            |
-|-------------------------------------------|
-|Species| Unit Cost [$] | Annual Cost [$/yr]|
 
+
+|Species| Unit Cost ($/kg) | Annual Cost ([mil]$/yr)|
+|:---   |:---           |:---               |
+|Benzene| 0.919         | 68.104|
 
 ### Cost of Labor
 
