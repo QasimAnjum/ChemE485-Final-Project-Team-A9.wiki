@@ -92,8 +92,10 @@ The compositions of the streams in Figure 1. are listed below in Table 2. The st
 
 ### Manufacturing Cost Summary
 
-|            Manufacturing Costs            |
+|            Raw Materials            |
 |-------------------------------------------|
+|Species| Unit Cost [$] | Annual Cost [$/yr]|
+
 
 ### Cost of Labor
 
