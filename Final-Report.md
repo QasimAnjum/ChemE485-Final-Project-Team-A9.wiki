@@ -241,21 +241,22 @@ Cumene, the primary product of interest in the plant, is also extremely toxic to
 
 ***
 
-# Conclusion
+## HAZOP 
 
-***
+| Process unit: | Mixer1 |
+|--------------|--------------|
+| Intention: | Mixes the benzene feed and the recycle (mainly benzene) |
 
-# References
-[1] "Price Analysis" https://m.echemi.com/productsInformation/pid_Rock35736-cumene.html  
-[2] “Benzene Achieves Record Sales.” Ceresana Research Publishes New Market Study, Engineering Specifiers, www.engineeringspecifier.com/around-the-industry/benzene-achieves-record-sales--ceresana-research-publishes-new-market-study. <br>
-[3] Cumene Market Size & Demand: Global Industry Analysis Report, 2025. Grand View Research, www.grandviewresearch.com/industry-analysis/cumene-market. <br>
-[4] Turton, Richard. Analysis, Synthesis, and Design of Chemical Processes. 4th ed., Pearson Education International, 2018. <br>
-[5] “Cumene: Uses, Benefits, and Chemical Safety Facts.” ChemicalSafetyFacts.org, 12 Mar. 2020, www.chemicalsafetyfacts.org/cumene/#safety-information. <br>
+| Guide Word | Deviation | Cause | Consequence | Action|
+|--------------|--------------|--------------|--------------|--------------|
+| No | Benzene feed flow is zero | Benzene valve is fully closed | No mixing takes place | Flow alarm on benzene feed stream |
+| No | Recycle stream flow is zero | T-101 not working | Product impurity | Proper maintenance |
+| Less | Flow leaving the pump is less than total inflow | Partial blockage in Topump | Mixer1 overflow, release of chemicals to environment |Level alarm and control |
+| Less | Concentration of Topump is low in benzene | Feed valve is almost closed | Reaction slows down | Level alarm and control in Mixer1 |
+| More | Liquid level in Mixer1 increases | Benzene feed valve is fully open | Reaction conversion decreases, raw material is wasted | Level control and alarm |
+| As well as | Liquid level decreases | Mixer1 leaks on the bottom | Release of chemicals to environment | Proper maintenance |
+| Part of | Topump concentration is inconsistent | Agitator in mixer broke | Raw material wasting | Proper maintenance |
 
-***
-
-# Appendix
-## HAZOP
 | Process unit: | E-101 |
 |--------------|--------------|
 | Intention: | Heats reactants up to 360℃ (reactor feed preparation) |
@@ -338,7 +339,37 @@ Cumene, the primary product of interest in the plant, is also extremely toxic to
 | As well as | Solid particle exiting in Dist2fed | A piece of pump broke off | Partial blockage of Dist2fed | Flowmeters to detect accumulation |
 | Part of | Compositions of Recycben and Dist2fed are less pure | Trays are weeping | Lower product purity | Pressure control system in T-101 |
 
+| Process unit: | T-102 |
+|--------------|--------------|
+| Intention: | Separates cumene and DIPB|
 
+| Guide Word | Deviation | Cause | Consequence | Action|
+|--------------|--------------|--------------|--------------|--------------|
+| No | Cumene and DIPB streams are empty | Dist2fed stream is blocked | all products leave through waste streams, dangerous pressure | Pressure alarm and self-shut off |
+| No | Short term no separation then partial separation | Some of the trays broke in the column | Product purity decreases | Proper maintenance |
+|Less | Lower purity of Cumene stream | Boil up heat exchanger over heating | Products don’t meet specification |
+| Less | Lower temperature in T-102 | Boil up heat exchanger broke | Cumene leaving in DIPB stream | Temperature alarm in distillation column |
+| More | Increased Dist2fed flow | Valve is fully open | More waste, less product purity | Valve flow control and alarm |
+| As well as | Cumene stream contaminated with water | Cooling water is leaking into the reactor | Product specifications are not met |Proper maintenance |
+| Part of | Cumene stream is contaminated with oil | Oil leaking from pump | Product specifications are not met | Proper maintenance |
+
+
+***
+
+# Conclusion
+
+***
+
+# References
+[1] "Price Analysis" https://m.echemi.com/productsInformation/pid_Rock35736-cumene.html  
+[2] “Benzene Achieves Record Sales.” Ceresana Research Publishes New Market Study, Engineering Specifiers, www.engineeringspecifier.com/around-the-industry/benzene-achieves-record-sales--ceresana-research-publishes-new-market-study. <br>
+[3] Cumene Market Size & Demand: Global Industry Analysis Report, 2025. Grand View Research, www.grandviewresearch.com/industry-analysis/cumene-market. <br>
+[4] Turton, Richard. Analysis, Synthesis, and Design of Chemical Processes. 4th ed., Pearson Education International, 2018. <br>
+[5] “Cumene: Uses, Benefits, and Chemical Safety Facts.” ChemicalSafetyFacts.org, 12 Mar. 2020, www.chemicalsafetyfacts.org/cumene/#safety-information. <br>
+
+***
+
+# Appendix
 
 ***
 
