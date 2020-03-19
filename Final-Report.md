@@ -175,7 +175,9 @@ As it can be seen, the plant becomes profitable during the fourth year and event
   To get a better understanding of what to expect from our reactor, we chose to model the pressure variation along the length of our reactor with the ergun equation shown below. 
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/Ergunequation.png)
 
-Details of the equation are in the appendices. We also utilized theoretical temperature and concentration variations with respect to reactor length equations to help us optimize our reactor. The other two equations can be found in the appendix. Below are the theoretical graphs that were developed. 
+Details of the equation are in the appendices. We also utilized theoretical temperature and concentration variations with respect to reactor length equations to help us further optimize our reactor. The other two equations can be found in the appendix as well. Below are the theoretical graphs that were developed. 
+
+![](
 
 ## Reactor Process
 
@@ -183,7 +185,7 @@ The design of the packed bed plug flow reactor was made by taking into considera
 
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/ReactTemp.PNG)
 **Figure 5.** Thermal fluid and process stream temperature as a function of reactor length.
-
+)
 The reactor configuration such as number of tubes, diameter and length was optimized in Aspen by trial and error. The main deciding factors were to keep the reactor at a constant temperature, obtain the most conversion and keep the reactor volume as low as possible. The most restricting factor was the temperature. Since the reaction is exothermic, it gives off heat, especially closer to the inlet where the reaction is the fastest. Therefore, a reactor with higher tube diameter can not get sufficient cooling near the inlet and its temperature decreases significantly towards the outlet. After trying a wide variety of options, we found the following specifications to be the best fit: <br>
 
 **Table 5.** Optimum Reactor Specifications
