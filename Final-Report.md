@@ -177,7 +177,7 @@ As it can be seen, the plant becomes profitable during the fourth year and event
 
 Details of the equation are in the appendices. We also utilized theoretical temperature and concentration variations with respect to reactor length equations to help us further optimize our reactor. The other two equations can be found in the appendix as well. Below are the theoretical graphs that were developed. 
 
-![](
+![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/Pressurevsreactlength.png)
 
 ## Reactor Process
 
