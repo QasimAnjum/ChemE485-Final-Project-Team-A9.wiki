@@ -273,6 +273,21 @@ Cumene, the primary product of interest in the plant, is also extremely toxic to
 | Part of | P-101 leaking process stream to environment | Pump wall damaged | Chemical release to environment | Proper maintenance, back up pump |
 | Reverse | Fluid flowing from Tomix1 to Topump | Tomix1 total blockage | Pressure build up | Periodical inspection and level alarm |
 
+| Process unit: | Mixer2 |
+|--------------|--------------|
+| Intention: | Mixes benzene with propylene |
+
+| Guide Word | Deviation | Cause | Consequence | Action|
+|--------------|--------------|--------------|--------------|--------------|
+| No | Tomix2 stream is empty | Propylene feed valve is completely closed | Raw material waste increases | Valve control and alarm |
+| No | Tomix1 stream is empty | P-101 broke | Raw material waste increasing | Proper maintenance, spare pump |
+| More | More fluid leaving than expected | Mixer2 leakage | Chemical release into environment | Proper maintenance |
+| More | Significant amount of vapor present | C-101 broke | Raw material waste increases | Spare compressor |
+| Less | Fluid leaving is less than fluid entering | Partial pipe blockage in Hxin due to buildup on wall | Mixer2 overflows | Periodical shut off and inspection |
+| Less | Outflow concentration is not consistent | Agitator in Mixer2 broke | Raw material waste increases | Concentration alarm |
+| As well as | Water present in Hxin | Rain water leakage into Mixer2 | Corrosion, two liquid phases in plant | Proper maintenance |
+| Part of | Liquid level increases | Hxin partially blocked by agitator piece that fell off | Chemical release to environment | Level alarm and control |
+
 | Process unit: | E-101 |
 |--------------|--------------|
 | Intention: | Heats reactants up to 360℃ (reactor feed preparation) |
