@@ -94,13 +94,15 @@ The compositions of the streams in Figure 1 are listed below in Table 2. Accordi
 
 
 #### Raw Materials
+**Table 3.** Shows the cost of raw materials used by the cumene plant.
 |Species| Unit Cost ($/kg) | Annual Cost ([mil]$/yr)|
 |:---   |:---           |:---               |
 |Benzene| 0.919         | 68.104|
 |Propylene|1.44| 57.899|
 
 #### Utility Costs 
-|Equipment| Electric Power (kW)| Cooling Water m<sup>3/hr|Medium Thermal Source (Mj/hr)|
+** Table 4.** Shows the utilities used by the cumene plant and their cost. 
+|Equipment| Electric Power (kW)| Cooling Water m<sup>3 /hr|Medium Thermal Source (Mj/hr)|
 |:---     |:---                |:---                        |:--- |
 |C-101  |363| - | - |
 |P-101 | 36.2| - | - |
@@ -110,6 +112,7 @@ The compositions of the streams in Figure 1 are listed below in Table 2. Accordi
 |Total yearly cost $/yr | 191,718| 31,400 | 99,720 |
 
 #### Equipment Costs 
+** Table 5.** Shows the equipment costs of the cumene plant.
 |Equipment | Purchased Equipment Cost ($)| Bare Module Costs|
 |:---      |:---                         |:---              |
 |C-101| 685,000 | 1,650,000 |
@@ -130,9 +133,9 @@ The cost of operating labor per year was determined based on data obtained and p
 
  𝑁<sub>OL</sub>=(6.29+31.7𝑃2+0.23𝑁<sub>𝑁𝑃</sub>)0.5
 
-where P is the number of particulate processing steps and N<sub>NP</sub> is the number of non-particulate processing steps. For this analysis, P was assumed equal to zero and the N<sub>NP</sub> was determined from Table 3. Note that pumps are not included in the total N<sub>NP</sub> calculation. 
+where P is the number of particulate processing steps and N<sub>NP</sub> is the number of non-particulate processing steps. For this analysis, P was assumed equal to zero and the N<sub>NP</sub> was determined from Table 6. Note that pumps are not included in the total N<sub>NP</sub> calculation. 
 
-**Table 3.** Number of Equipment & Particulate Processing Steps.
+**Table 6.** Number of Equipment & Particulate Processing Steps.
 |Equipment Type|Number of Equipment|N<sub>NP</sub>|
 |--------------|-------------------|--------------|
 |Compressors|1|1|
@@ -146,7 +149,7 @@ where P is the number of particulate processing steps and N<sub>NP</sub> is the 
 Based on a P equal to zero and N<sub>NP</sub> equal to 11, the N<sub>OL</sub> is equivalent to 2.97 operators required per shift. Assuming that a typical operator works an 8-hour shift per day, 5 days per week, for 49 weeks out of the year, the number of operators needed per year is multiplied by 4.5. Rounding up, this requires the plant to employ 14 operators per year. Turton cites from the Bureau of Labor Statistics that the typical operator makes on average $59,580/yr [4]. The total cost of operating labor annually amounts to $834,120. 
 
 ### Equipment Summary
-**Table 4.** Major Equipment Summary for Cumene Plant
+**Table 7.** Major Equipment Summary for Cumene Plant
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/EquipmentSummaryFinal.PNG)
 ### Cash Flow Diagrams
 
@@ -215,7 +218,7 @@ The design of the packed bed plug flow reactor was made by taking into considera
 
 The reactor configuration such as number of tubes, diameter and length was optimized in Aspen by trial and error. The main deciding factors were to keep the reactor at a constant temperature, obtain the most conversion and keep the reactor volume as low as possible. The most restricting factor was the temperature. An example of restriction is that since the reaction is exothermic, it gives off heat, especially closer to the inlet where the reaction is the fastest. Therefore, a reactor with higher tube diameter can not get sufficient cooling near the inlet and its temperature decreases significantly towards the outlet. After trying a wide variety of options, we found the following specifications to be the best fit: <br>
 
-**Table 5.** Optimum Reactor Specifications
+**Table 8.** Optimum Reactor Specifications
 |Volume (m<sup>3</sup>)|Length of Reactor (m)|Number of Tubes|Diameter of Tube (m)|
 |------|---------------|----------------|------|
 |1700|15|400|0.03|
@@ -245,6 +248,8 @@ Cumene, the primary product of interest in the plant, is also extremely toxic to
 
 HAZOP is the most widely used hazard analysis technique for chemical plants [4]. It is recommended to conduct during the design phase to ensure the plant safety and minimize the chance for early malfunction and shutdown. During the cumene plant HAZOP analysis, it was found to be necessary to install at minimum: flow alarms on all streams, temperature and pressure alarm on all streams and reactor, emergency self-shut off on reactor, level controls in mixers, spare pump and compressor, valve control and alarm. Furthermore, a periodical shutdown and inspection of the plant is recommended as part of proper maintenance. 
 
+
+**Table 9.** HAZOP analysis for V-101.
 | Process unit: | Mixer1 |
 |--------------|--------------|
 | Intention: | Mixes the benzene feed and the recycle (mainly benzene) |
@@ -260,6 +265,7 @@ HAZOP is the most widely used hazard analysis technique for chemical plants [4].
 | Part of | Topump concentration is inconsistent | Agitator in mixer broke | Raw material wasting | Proper maintenance |
 
 
+**Table 10.** HAZOP analysis for P-101.
 | Process unit: | P-101 |
 |--------------|--------------|
 | Intention: | Pumps liquid from Mixer1 to Mixer2 |
@@ -277,6 +283,7 @@ HAZOP is the most widely used hazard analysis technique for chemical plants [4].
 | Reverse | Fluid flowing from Tomix1 to Topump | Tomix1 total blockage | Pressure build up | Periodical inspection and level alarm |
 
 
+**Table 11.** HAZOP analysis for C-101.
 | Process unit: | C-101 |
 |--------------|--------------|
 | Intention: | Increases the pressure of propylene feed |
@@ -294,6 +301,7 @@ HAZOP is the most widely used hazard analysis technique for chemical plants [4].
 | Reverse | Pressure lowers in compressor | Compressor set to 0.41 bar | Raw material waste increases | Pressure alarm |
 
 
+**Table 12.** HAZOP analysis for V-102.
 | Process unit: | Mixer2 |
 |--------------|--------------|
 | Intention: | Mixes benzene with propylene |
@@ -310,6 +318,7 @@ HAZOP is the most widely used hazard analysis technique for chemical plants [4].
 | Part of | Liquid level increases | Hxin partially blocked by agitator piece that fell off | Chemical release to environment | Level alarm and control |
 
 
+**Table 13.** HAZOP analysis for E-101.
 | Process unit: | E-101 |
 |--------------|--------------|
 | Intention: | Heats reactants up to 360℃ (reactor feed preparation) |
@@ -328,6 +337,7 @@ HAZOP is the most widely used hazard analysis technique for chemical plants [4].
 | Reverse | Decrease in temperature of reactants | No reaction in reactor | No product is being made | Temperature alarm on reactor feed |
 
 
+**Table 14.** HAZOP analysis for E-102.
 | Process unit: | E-102 |
 |--------------|--------------|
 | Intention: | Heats reactants up to 380℃ (reactor feed preparation) |
@@ -346,6 +356,7 @@ HAZOP is the most widely used hazard analysis technique for chemical plants [4].
 | Reverse | Reactants leave at lower temperature | Cooling valve is on | Less reaction | Thermal fluid temperature alarm |
 
 
+**Table 15.** HAZOP analysis for R-101.
 | Process unit: | R-101 |
 |--------------|--------------|
 | Intention: | Turns the reactants into products using a catalyst |
@@ -364,6 +375,7 @@ HAZOP is the most widely used hazard analysis technique for chemical plants [4].
 | Reverse | Process stream flows from the reactor to Reactin | Partial blockage in reactor | Pressure build up | Proper maintenance |
 
 
+**Table 16.** HAZOP analysis for V-103.
 | Process unit: | Flashsep |
 |--------------|--------------|
 | Intention: | Separates vapor phase components (at 1.75 bar) from liquid phase components|
@@ -381,6 +393,7 @@ HAZOP is the most widely used hazard analysis technique for chemical plants [4].
 | Reverse | Only vapor in Flash separator| Valve is barely open | Liquid components are evaporated and exit through Waste | Pressure sensor and alarm on Valveout |
 
 
+**Table 17.** HAZOP analysis for T-101.
 | Process unit: | T-101 |
 |--------------|--------------|
 | Intention: | Separates benzene for recycle|
@@ -395,6 +408,7 @@ HAZOP is the most widely used hazard analysis technique for chemical plants [4].
 | Part of | Compositions of Recycben and Dist2fed are less pure | Trays are weeping | Lower product purity | Pressure control system in T-101 |
 
 
+**Table 18.** HAZOP analysis for T-102.
 | Process unit: | T-102 |
 |--------------|--------------|
 | Intention: | Separates cumene and DIPB|
