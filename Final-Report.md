@@ -172,6 +172,9 @@ As it can be seen, the plant becomes profitable during the fourth year and event
 # Discussion
 
 ## Theoretical Approach
+  To get a better understanding of what to expect from our reactor, we chose to model the pressure variation with the ergun equation shown below. 
+![]()
+
 
 ## Reactor Process
 
