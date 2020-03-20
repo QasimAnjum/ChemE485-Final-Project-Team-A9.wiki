@@ -3,7 +3,7 @@
 
 __To whom it may concern,__
 
-__The enclosed report encompasses our design team's estimation of the minimum price such that the construction and operation of a new plant, which will produce 100,000 metric tons/yr of cumene (> 99% purity), will be profitable. Our team designed and optimized a cumene production plant to minimize the break-even price of cumene C<sub>B</sub> that can sustain the set up and operation costs of the plant and then compared it with the current selling price. Our estimated C<sub>B</sub> was approximately $1.02/kg whereas the current selling price is around $1.125/kg [1]. Therefore, we are pleased to inform you that setting up and operating a cumene production plant is feasible and can generate decent profits.__
+__The enclosed report encompasses our design team's estimation of the minimum break even price of cumene such that the construction and operation of a new plant, which will produce 100,000 metric tons/yr of cumene (> 99% purity), will be profitable. Our team designed and optimized a cumene production plant to minimize the break-even price of cumene C<sub>B</sub> that can sustain the set up and operation costs of the plant and then compared it with the current selling price. Our estimated C<sub>B</sub> was approximately $1.02/kg whereas the current selling price is around $1.125/kg [1]. Therefore, we are pleased to inform you that setting up and operating a cumene production plant is feasible and can generate decent profits.__
 
 __Thank you for trusting and assigning this task to our team. I hope this report can help you make informed decisions.__
 
@@ -56,16 +56,16 @@ Isopropylbenzene, more commonly referred to as cumene, is an important chemical 
 
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/ReactionKineticsFinalReport.png) 
 
-According to Grand View Research, the global cumene market in 2016 was worth $18.8 billion [3] and is expected to grow through the year 2025 and beyond. Our team was tasked with designing and optimizing a cumene production plant producing 100,000 MT/yr of >99% pure cumene, to estimate the minimum break-even price of cumene C<sub>B</sub>, which could sustain the set up and operation costs of the plant. We were also tasked with comparing C<sub>B</sub> to the current selling price of cumene to analyze whether the process was feasible or not.  In order to do so, we designed and optimized our cumene production plant around minimizing C<sub>B</sub>. We used the equation below as our objective function to find the minimum C<sub>B</sub>: <br>
+According to Grand View Research, the global cumene market in 2016 was worth $18.8 billion [3] and is expected to grow through the year 2025 and beyond. Our team was tasked with designing and optimizing a cumene production plant producing 100,000 MT/yr of >99% pure cumene, to estimate the minimum break-even price of cumene C<sub>B</sub>, which could sustain the set up and operation costs of the plant. We were also tasked with comparing C<sub>B</sub> to the current selling price of cumene to analyze whether the process was feasible or not. In order to do so, we designed and optimized our cumene production plant around minimizing C<sub>B</sub>. We used the equation below as our objective function to find the minimum C<sub>B</sub>: <br>
 
 ___(Cumene Produced per Year) (C<sub>B</sub>) = Annuity Value of Total Installed Cost + Annual Cost of Raw Materials + Annual Utility Cost - Annual Revenue from Byproducts - Annual Credit from Fuel Gas and Steam___<br>
 
-We achieved this by using operating conditions that resulted in high conversion and low equipment costs. We also lowered the utility costs of the plant by using a design which used hot and cold process streams for heat exchange instead of thermal fluids. Furthermore, we designed the plant to recycle majority of the unreacted raw materials back into the reactor which lowered the raw material costs. All these steps optimized the given objective function and gave us C<sub>B</sub>. While designing the plant we had to mindful of certain constraints. The problem statement specified that the reaction temperature was between 300-400 ℃ and that it should not deviate more than 20 ℃ from the optimum temperature. This constrain forced us to use a long reactor with smaller tubes to optimize the equipment and utility costs. At the end, we generated Cash Flow Diagrams to visualize how much profit would be  generated over 10 years if we priced the cumene between C<sub>B</sub> and the current selling price to analyze the viability of the project. 
+We achieved this by using operating conditions that resulted in high conversion and low equipment costs. We also lowered the utility costs of the plant by using a design which relied on hot and cold process streams for heat exchange instead of thermal fluids. Furthermore, we designed the plant to recycle majority of the unreacted raw materials back into the reactor which lowered the raw material costs. All these steps optimized the given objective function and gave us C<sub>B</sub>. While designing the plant we had to be mindful of certain constraints. The problem statement specified that the reaction temperature was between 300-400 ℃ and that it should not deviate more than 20 ℃ from the optimum temperature. This constrain forced us to use a longer reactor with smaller tubes to optimize the equipment and utility costs. At the end, we generated Cash Flow Diagrams to visualize how much profit would be  generated over 10 years if we priced the cumene between C<sub>B</sub> and the current selling price to analyze the viability of the project. 
 
 # Results
 ## Process Flow Diagram
 
-The design structure of the cumene production plant was modeled using Aspen Plus V8.6 simulation software via the SRK method. Figure 1 shows the process flow diagram of the cumene plant. In this process, liquid benzene and gaseous propylene are independently fed in two streams. The benzene feed and the benzene recycle feed get mixed in a mixer (V-101). The feed and recycle streams are pressurized to 41 bar in a pump (P-101) and a compressor (C-101) and then fed to a mixer (V-102). After the mixer, heat exchanger (E-101) uses the products from the reactor (~390℃) to heat up the reactor feed to 360℃ then heat exchanger (E-102) heats up the process stream to 380℃. The process stream then enters a packed bed reactor (R-101) with cocurrent cooling. The reactions produce cumene by the main reaction and DIPB by a side reaction. Also exiting from the reactor (R-101) are the unreacted reactants and inert propane. The process stream, after partially heating up the feed, enters the valve (Valve) where the pressure gets lowered to 1.75 bar, then a flash separator (V-103) allows the easily evaporated components (mainly propane) to leave the process before additional separations occur in two distillation towers. The first distillation tower (T-101) separates mainly benzene for recovery. The second distillation tower (T-102) separates the desired product (cumene) and the byproduct (DIPB).
+The design structure of the cumene production plant was modeled using Aspen Plus V8.6 simulation software via the SRK method. Figure 1 shows the process flow diagram of the cumene plant. In this process, liquid benzene and gaseous propylene are independently fed in two streams. The benzene feed and the benzene recycle feed get mixed in a mixer (V-101). The feed and recycle streams are pressurized to 41 bar in a pump (P-101) and a compressor (C-101) and then fed to a mixer (V-102). After the mixer, heat exchanger (E-101) uses the products from the reactor (~390℃) to heat up the reactor feed to 360℃ then heat exchanger (E-102) heats up the process stream to 380℃. The process stream then enters a packed bed reactor (R-101) with co-current cooling. The reactions produce cumene by the main reaction and DIPB by a side reaction. Also exiting from the reactor (R-101) are the unreacted reactants and inert propane. The process stream, after partially heating up the feed, enters the valve (Valve) where the pressure gets lowered to 1.75 bar, then a flash separator (V-103) allows the easily evaporated components (mainly propane) to leave the process before additional separations occur in two distillation towers. The first distillation tower (T-101) separates mainly benzene for recovery. The second distillation tower (T-102) separates the desired product (cumene) and the byproduct (DIPB).
 
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/PDFFinal.PNG)
 **Figure 1.** A comprehensive process flow diagram of the proposed plant created for optimizing cumene production. All major pieces of equipment and process streams are included. 
@@ -132,9 +132,9 @@ The compositions of the streams in Figure 1 are listed below in Table 2. Accordi
 
 The cost of operating labor per year was determined based on data obtained and presented in Turton’s Analysis, Synthesis, and Design of Chemical Processes [4]. According to this text, the number of operators per shift, N<sub>OL</sub> can be calculated using the following equation: <br>
 
- 𝑁<sub>OL</sub>=(6.29+31.7𝑃2+0.23𝑁<sub>𝑁𝑃</sub>)0.5
+𝑁<sub>OL</sub>=(6.29+31.7𝑃2+0.23𝑁<sub>𝑁𝑃</sub>)0.5
 
-where P is the number of particulate processing steps and N<sub>NP</sub> is the number of non-particulate processing steps. For this analysis, P was assumed equal to zero and the N<sub>NP</sub> was determined from Table 6. Note that pumps are not included in the total N<sub>NP</sub> calculation. 
+where P is the number of particulate processing steps and N<sub>NP</sub> is the number of non-particulate processing steps. For this analysis, P was assumed equal to zero and the N<sub>NP</sub> was determined from Table 6. below. Note that pumps are not included in the total N<sub>NP</sub> calculation. 
 
 **Table 6.** Number of Equipment & Particulate Processing Steps.
 |Equipment Type|Number of Equipment|N<sub>NP</sub>|
@@ -171,7 +171,7 @@ Lastly, we calculated the after tax profit (tax rate of 23%) and made an After-T
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/DiscountedCumulativeCFD.png)
 **Figure 4.** Discounted Cumulative Cash Flow Diagram
 
-As it can be seen, the plant becomes profitable during the fourth year and eventually makes around $8.9 million after-tax profit over the span of 10 years.
+As it can be seen from the figure above, the plant becomes profitable during the fourth year and eventually makes around $8.9 million after-tax profit over the span of 10 years.
 
 ***
 
@@ -209,17 +209,17 @@ The optimal yield of cumene was based off of what we could converge in Aspen sim
 
 **Figure 9.** Aspen Reactor Composition along the length of the reactor.
 
-We found really good agreement between our simulation, and theoretical approach. This further confirms the chosen optimal conditions for our reactor. 
+As it can be seen, we found really good agreement between our simulation, and the theoretical approach. This further corroborates the chosen optimal conditions for our reactor. 
 
 ## Reactor Process
 
-The design of the packed bed plug flow reactor was made by taking into consideration important factors such as reaction kinetics, temperature, pressure drop, and coolant fluid. Water was chosen for the coolant fluid due to its ease of availability, efficiency in cooling, and low cost. Concurrent cooling was found to be more effective because the coolest temperature of the cooling water is at the inlet side of the reactor. The reactor needs the most cooling at the inlet side of the reactor because the reaction rate is the highest at the inlet due to high reactant concentration. Therefore, concurrent cooling was found to be the best fit. Countercurrent cooling was also tested and found unfit for the process. Figure 10. shows the temperature of the thermal fluid (cooling water) and process stream as a function of reactor length using concurrent cooling.
+The design of the packed bed plug flow reactor was made by taking into consideration important factors such as reaction kinetics, temperature, pressure drop, and coolant fluid. Water was chosen for the coolant fluid due to its ease of availability, efficiency in cooling, and low cost. Co-current cooling was found to be more effective because the coolest temperature of the cooling water is at the inlet side of the reactor. The reactor needs the most cooling at the inlet side of the reactor because the reaction rate is the highest at the inlet due to high reactant concentration. Therefore, co-current cooling was found to be the best fit. Countercurrent cooling was also tested and found unfit for the process. Figure 10. shows the temperature of the thermal fluid (cooling water) and process stream as a function of reactor length using co-current cooling.
 
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/ReactTemp.PNG)
 
 **Figure 10.** Thermal fluid and process stream temperature as a function of reactor length.
 
-The reactor configuration such as number of tubes, diameter and length was optimized in Aspen by trial and error. The main deciding factors were to keep the reactor at a constant temperature, obtain the most conversion and keep the reactor volume as low as possible. The most restricting factor was the temperature. An example of restriction is that since the reaction is exothermic, it gives off heat, especially closer to the inlet where the reaction is the fastest. Therefore, a reactor with higher tube diameter can not get sufficient cooling near the inlet and its temperature decreases significantly towards the outlet. After trying a wide variety of options, we found the following specifications to be the best fit: <br>
+The reactor configuration such as number of tubes, diameter and length was optimized in Aspen by trial and error. The main deciding factors were to keep the reactor at a fairly constant temperature, obtain the highest conversion and keep the reactor volume as low as possible. The most restrictive factor was the keeping the temperature constant. An example of this constraint is that since the reaction is exothermic, it gives off heat, especially closer to the inlet where the reaction is the fastest. Therefore, a reactor with larger tube diameter can not get sufficient cooling near the inlet and a reactor with smaller tube diameter decreases the temperature significantly towards the outlet. After trying a wide variety of options, we found the following specifications to be the best fit: <br>
 
 **Table 8.** Optimum Reactor Specifications
 |Volume (m<sup>3</sup>)|Length of Reactor (m)|Number of Tubes|Diameter of Tube (m)|
@@ -250,7 +250,6 @@ Cumene, the primary product of interest in the plant, is also extremely toxic to
 ## HAZOP process hazards analysis
 
 HAZOP is the most widely used hazard analysis technique for chemical plants [4]. It is recommended to conduct during the design phase to ensure the plant safety and minimize the chance for early malfunction and shutdown. During the cumene plant HAZOP analysis, it was found to be necessary to install at minimum: flow alarms on all streams, temperature and pressure alarm on all streams and reactor, emergency self-shut off on reactor, level controls in mixers, spare pump and compressor, valve control and alarm. Furthermore, a periodical shutdown and inspection of the plant is recommended as part of proper maintenance. 
-
 
 **Table 9.** HAZOP analysis for V-101.
 | Process unit: | V-101 |
