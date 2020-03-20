@@ -3,7 +3,7 @@
 
 __To whom it may concern,__
 
-__The enclosed report encompasses our design team's estimation of the minimum price such that the construction and operation of a new plant, which will produce 100,000 metric tons/yr of cumene (atleast 99% pure), will be profitable. Our team designed and optimized a cumene production plant to minimize the break-even price of cumene C<sub>B</sub> that can sustain the set up and operation costs of the plant and then compared it with the current selling price. Our estimated C<sub>B</sub> was approximately $1.02/kg whereas the current selling price is around $1.125/kg [1]. Therefore, we are pleased to inform you that setting up and operating a cumene production plant is feasible and can generate decent profits.__
+__The enclosed report encompasses our design team's estimation of the minimum price such that the construction and operation of a new plant, which will produce 100,000 metric tons/yr of cumene (> 99% purity), will be profitable. Our team designed and optimized a cumene production plant to minimize the break-even price of cumene C<sub>B</sub> that can sustain the set up and operation costs of the plant and then compared it with the current selling price. Our estimated C<sub>B</sub> was approximately $1.02/kg whereas the current selling price is around $1.125/kg [1]. Therefore, we are pleased to inform you that setting up and operating a cumene production plant is feasible and can generate decent profits.__
 
 __Thank you for trusting and assigning this task to our team. I hope this report can help you make informed decisions.__
 
@@ -56,7 +56,7 @@ Isopropylbenzene, more commonly referred to as cumene, is an important chemical 
 
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/ReactionKineticsFinalReport.png) 
 
-According to Grand View Research, the global cumene market in 2016 was worth $18.8 billion [3] and is expected to grow through the year 2025 and beyond. Our team was tasked with designing and optimizing a cumene production plant to estimate the minimum break-even price of cumene, C<sub>B</sub>, which could sustain the set up and operation costs of the plant. We were also tasked with comparing C<sub>B</sub> to the current selling price of cumene to analyze whether the process was feasible or not.  In order to do so, we designed and optimized our cumene production plant around minimizing C<sub>B</sub>. We used the equation below as our objective function to find the minimum C<sub>B</sub>: <br>
+According to Grand View Research, the global cumene market in 2016 was worth $18.8 billion [3] and is expected to grow through the year 2025 and beyond. Our team was tasked with designing and optimizing a cumene production plant producing 100,000 MT/yr of >99% pure cumene, to estimate the minimum break-even price of cumene C<sub>B</sub>, which could sustain the set up and operation costs of the plant. We were also tasked with comparing C<sub>B</sub> to the current selling price of cumene to analyze whether the process was feasible or not.  In order to do so, we designed and optimized our cumene production plant around minimizing C<sub>B</sub>. We used the equation below as our objective function to find the minimum C<sub>B</sub>: <br>
 
 ___(Cumene Produced per Year) (C<sub>B</sub>) = Annuity Value of Total Installed Cost + Annual Cost of Raw Materials + Annual Utility Cost - Annual Revenue from Byproducts - Annual Credit from Fuel Gas and Steam___<br>
 
