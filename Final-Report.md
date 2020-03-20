@@ -459,6 +459,11 @@ Figure A.2. Main flowsheet set up of cumene plant in Aspen.
 
 ## E.1 Mole Balances
 
+![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/eq1.png)
+
+
+![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/eq2.png)
+
 ## E.2 Energy Balances
 
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/Equations.png)
