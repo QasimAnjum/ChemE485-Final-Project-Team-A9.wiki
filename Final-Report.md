@@ -226,6 +226,8 @@ The reactor configuration such as number of tubes, diameter and length was optim
 |------|---------------|----------------|------|
 |1700|15|400|0.03|
 
+Lastly, we used the reactor outlet stream and extracted its energy to heat the incoming reactant feed. Throughout our design we relied heavily on process streams for heat exchange and tried to minimize the use of thermal fluids. This helped us optimize the plant to minimize the energy wasted and the use of thermal fluids, thus lowering utility costs.  
+
 ## Separation Process
 
 The overall separations process occurs directly after the reaction vessel in one flash separator (V-103) and two distillation columns (T-101 and T-102). Exiting from the reactor are five components, propylene, propane, benzene, DIPB, and cumene. A flash separator (Flashsep) is first needed to evaporate the propylene and propane, which have respective boiling points of -47.6 °C and -42 °C. The separator is 5.2 m tall and 1 m in diameter. <br>
