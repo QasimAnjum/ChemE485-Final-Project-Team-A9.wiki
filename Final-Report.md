@@ -26,7 +26,7 @@ __Team A9__
                        Qasim Anjum, Brigitta Bedwell, Gabe Lozada, Dorathy Ly
 ***
 # Abstract
-Our team was delegated with the task of designing and optimizing a cumene production plant that would produce 100,000 MT/yr of cumene. The goal of the project was to optimize the cumene production plant to find the minimum break-even cumene price C<sub>B</sub> that would be able to sustain the set up and operation costs of the plant. The given plant life was 10 years and the interest rate at which the FCI was made available was 15%. Our team designed and optimized the plant around the objective of minimizing C<sub>B</sub> and approximated it to be around $1.02/kg which is lower than the current selling price of $1.125/kg. This indicates that the plant is feasible and can generate decent profits. According to our analysis, selling the cumene at $1.1/kg, which is lower than the current selling price, would result in an after-tax profit of $9.5 million over the span of 10 years.
+Our team was delegated with the task of designing and optimizing a cumene production plant that would produce 100,000 MT/yr of >99% pure cumene. The goal of the project was to optimize the cumene production plant to find the minimum break-even cumene price C<sub>B</sub> that would be able to sustain the set up and operation costs of the plant. The given plant life was 10 years and the interest rate at which the FCI was made available was 15%. Our team designed and optimized the plant around the objective of minimizing C<sub>B</sub> and approximated it to be around $1.02/kg which is lower than the current selling price of $1.125/kg. This indicates that the plant is feasible and can generate decent profits. According to our analysis, selling the cumene at $1.1/kg, which is lower than the current selling price, would result in an after-tax profit of $8.9 million over the span of 10 years.
 
 ***
 
@@ -150,8 +150,10 @@ where P is the number of particulate processing steps and N<sub>NP</sub> is the 
 Based on a P equal to zero and N<sub>NP</sub> equal to 11, the N<sub>OL</sub> is equivalent to 2.97 operators required per shift. Assuming that a typical operator works an 8-hour shift per day, 5 days per week, for 49 weeks out of the year, the number of operators needed per year is multiplied by 4.5. Rounding up, this requires the plant to employ 14 operators per year. Turton cites from the Bureau of Labor Statistics that the typical operator makes on average $59,580/yr [4]. The total cost of operating labor annually amounts to $834,120. 
 
 ### Equipment Summary
+
 **Table 7.** Major Equipment Summary for Cumene Plant
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/EquipmentSummaryFinalReport.PNG)
+
 ### Cash Flow Diagrams
 
 We set the price of cumene to $1.1/kg which is higher than the minimum break-even price but lower than the current selling price of $1.125, and generated Cash Flow Diagrams to visualize how much profit can be generated over the span of 10 years. The figure below displays the Non-Discounted Discrete CFD. The Fixed Capital Investment was around $11.06 million, whereas, the the gross profit was around $4.67 million per year for 10 years.
@@ -169,7 +171,7 @@ Lastly, we calculated the after tax profit (tax rate of 23%) and made an After-T
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/DiscountedCumulativeCFD.png)
 **Figure 4.** Discounted Cumulative Cash Flow Diagram
 
-As it can be seen, the plant becomes profitable during the fourth year and eventually makes around $9.5 million after-tax profit over the span of 10 years.
+As it can be seen, the plant becomes profitable during the fourth year and eventually makes around $8.9 million after-tax profit over the span of 10 years.
 
 ***
 
@@ -461,11 +463,12 @@ Figure A.2. Main flowsheet set up of cumene plant in Aspen.
 
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/eq1.png)
 
-
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/eq2.png)
 
 ## E.2 Energy Balances
 
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/Equations.png)
+
+### Equation Constants:
 
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/EquationsConstants.png)
