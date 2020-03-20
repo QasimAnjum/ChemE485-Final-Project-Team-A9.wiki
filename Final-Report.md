@@ -451,6 +451,16 @@ Figure A.1. Optimized reactor temperature as a function of reactor length using 
 
 ![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/Aspscr.png)
 Figure A.2. Main flowsheet set up of cumene plant in Aspen.
+
+
 ***
 
 # Equations
+
+## E.1 Mole Balances
+
+## E.2 Energy Balances
+
+![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/Equations.png)
+
+![](https://github.com/QasimAnjum/ChemE485-Final-Project-Team-A9/blob/master/EquationsConstants.png)
